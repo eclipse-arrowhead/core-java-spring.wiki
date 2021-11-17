@@ -22,9 +22,9 @@ Why MySQL? Beacuse it was developed for speed, and maintains a reputation for be
 
 **Mandatory Core Systems**
 
-* Service Registry
-* Authorization
-* Orchestrator
+* [Service Registry](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview)
+* [Authorization](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
+* [Orchestrator](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Overview)
 
 **Supporting Core Systems**
 
