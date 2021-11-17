@@ -7,4 +7,6 @@ Returns a "Got it!" message with the purpose of testing the core service availab
 
 `GET /serviceregistry/echo`
 
+**output**: string
+
 ## Private Services
