@@ -1,10 +1,20 @@
-**About**
+**ABOUT**
 
 * [Home](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Home)
 * [Implementation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation)
 
-**Quick Start Guide**
+**GETTING STARTED**
 
-**Mandatory Core Systems**
+**Certificates**
 
-**Supporting Core Systems**
+**How to run?**
+
+**MANDATORY CORE SYSTEMS**
+
+**Service Registry**
+
+**Authorization**
+
+**Orchestrator**
+
+**SUPPORTING CORE SYSTEMS**
