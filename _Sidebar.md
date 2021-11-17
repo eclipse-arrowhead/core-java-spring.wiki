@@ -7,7 +7,7 @@
 
 **Certificates**
 
-**How to run?**
+**Quick start**
 
 **MANDATORY CORE SYSTEMS**
 
