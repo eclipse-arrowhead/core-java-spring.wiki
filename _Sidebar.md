@@ -16,9 +16,14 @@
 * [Service Registry - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Services)
 * [Service Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Management)
 
-
 **Authorization**
+* [Authorization - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
+* [Authorization - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Services)
+* [Authorization - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Management)
 
 **Orchestrator**
+* [Orchestrator - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Overview)
+* [Orchestrator - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Services)
+* [Orchestrator - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Management)
 
 **SUPPORTING CORE SYSTEMS**
