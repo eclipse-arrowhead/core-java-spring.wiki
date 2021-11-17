@@ -12,6 +12,7 @@
 **MANDATORY CORE SYSTEMS**
 
 **Service Registry**
+* [Service Registry - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry---Services)
 
 **Authorization**
 
