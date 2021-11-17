@@ -1,6 +1,8 @@
-**Home**
+**About**
 
-* [About Eclipse Arrowhead](https://github.com/eclipse-arrowhead/core-java-spring/wiki/About-Eclipse-Arrowhead)
+* [Home](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Home)
+
+**Quick Start Guide**
 
 **Mandatory Core Systems**
 
