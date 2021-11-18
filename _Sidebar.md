@@ -14,6 +14,7 @@
 **Service Registry**
 * [Service Registry - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview)
 * [Service Registry - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Services)
+  * [Service Registry - Echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Echo)
 * [Service Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Management)
 * [Service Registry - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration)
 
