@@ -1,4 +1,4 @@
-Service Registry Manadtory Core System provides the data storage functionality where the information related to the Services offered within the Local Cloud are stored.
+Service Registry Mandatory Core System provides the data storage functionality where the information related to the Services offered within the Local Cloud are stored.
 
 ## Specifications
 
