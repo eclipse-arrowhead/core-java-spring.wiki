@@ -11,6 +11,16 @@ _Exception:_ Translator Supporting Core Sytem is allowed to register other servi
 ### Service Description
 Registers a service provided by a system.
 
+_Related configurations:_
+* [ttl_scheduled](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#ttl_scheduled)
+* [ttl_interval](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#ttl_interval)
+* [use_strict_service_intf_name_verifier](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#use_strict_service_intf_name_verifier)
+* [use_strict_service_definition_verifier](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#use_strict_service_definition_verifier)
+* [use_network_address_detector](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#use_network_address_detector)
+* [filter_proxy_addresses](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#filter_proxy_addresses)
+* [allow_self_addressing](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#allow_self_addressing)
+* [allow_non_routable_addressing](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#allow_non_routable_addressing)
+
 ## Service Intrefaces
 
 ### HTTP interface
