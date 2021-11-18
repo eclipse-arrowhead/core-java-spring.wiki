@@ -55,11 +55,14 @@ _**input**_: json
 | providerSystem.systemName | string| yes | Name of the provider system. |
 | providerSystem.address| string | yes | Network address of the provider system. |
 | providerSystem.port | string | yes | Port of the provider system. |
-| providerSystem.authenticationInfo| string | no | Public key of the provider system's certificate. |
+| providerSystem.authenticationInfo | string | no | Public key of the provider system's certificate. |
 | providerSystem.metadata| key-value pairs | no | Additional properties about the provider system. |
 | serviceUri | string | yes | URI of the service |
 | endOfValidity| string | no | Service is available until this UTC timestamp (ISO8601 format). Example: 2011-12-03T10:15:30Z |
-
+| secure | string | no| Security level of the service. Possible values: NOT_SECURE, CERTIFICATE, TOKEN |
+| metadata| key-value pairs | no | Additional properties about the provided service instance. |
+| version| integer | no | Version of the provided service instance |
+| interfaces | string array | yes | List of the interfaces the service instance supports. Name pattern: protocol-SECURE|INSECURE-format. (e.g.: HTTP-SECURE-JSON) |
 
 
 
@@ -117,6 +120,8 @@ Unexpected error: `HTTP 500-Internal Server Error`
 | Release | Change |
 | ------- | ------ |
 | 4.2.0 | HTTP interface has been implemented |
-| 4.4.0 | HTTP input: "metadata" optional fielad has been added to "providerSystem".
-| 4.4.0 | HTTP output: "metadata" optional fielad has been added to "provider" |
+| 4.4.0 | HTTP input: "metadata" optional field has been added to "providerSystem".
+| 4.4.0 | HTTP output: "metadata" optional field has been added to "provider" |
 | 4.4.0 | Service Acces Control: Translator Core System has been added as exception, therefroe it is allowed to register services other than its own ones. |
+| 4.4.0 | HTTP input: format of "endOfValidity" optional field has been changed to ISO8601.
+| 4.4.0 | HTTP output: format of "endOfValidity" optional field has been changed to ISO8601.
