@@ -132,6 +132,6 @@ Unexpected error: `HTTP 500-Internal Server Error`
 | 4.2.0 | HTTP interface has been implemented |
 | 4.4.0 | HTTP input: "metadata" optional field has been added to "providerSystem".
 | 4.4.0 | HTTP output: "metadata" optional field has been added to "provider" |
-| 4.4.0 | Service Acces Control: Translator Core System has been added as exception, therefroe it is allowed to register services other than its own ones. |
+| 4.4.0 | Service Access Control: Translator Core System has been added as exception, therefroe it is allowed to register services other than its own ones. |
 | 4.4.0 | HTTP input: format of "endOfValidity" optional field has been changed to ISO8601.
 | 4.4.0 | HTTP output: format of "endOfValidity" optional field has been changed to ISO8601.
