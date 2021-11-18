@@ -21,3 +21,11 @@ The Key-Store is intended to store the certificates and/or key-pair certificates
 ## The Trust-Store
 
 The Trust-Store is containing those certificates, what the web-server considers as trusted ones. Arrowhead Framework is designed for handling the `p12` type of Trust-Stores. Typically your Trust-Store should contain only the cloud certificate, which ensures that only those incoming HTTPS requests are authorized to access, which are having this certificate within their certificate chain.
+
+## System Operator Certificate
+
+The System Operator Certificate is a special client certificate with the naming convention of `sysop.my-cloud.my-company.arrowhead.eu`.
+SysOp certificate allows the client to use the management endpoints of the Arrowhead Core Systems. Typical usage of SysOp certificate is by front end applications running in a web browser (for example if you want to access the Swagger or use the Management Tool in secure mode.
+* [Import SysOp Certificate (Windows 10)](documentation/certificates/import_sysop_certificate_win10.pdf)
+* [Import SysOp Certificate (macOS)](documentation/certificates/import_sysop_certificate_macos.pdf)
+* [Import SysOp Certificate (Linux)](documentation/certificates/import_sysop_certificate_linux.pdf)
