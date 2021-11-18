@@ -3,3 +3,6 @@ Service Registry Mandatory Core System provides the data storage functionality w
 ## Specifications
 
 * {placeholder}
+
+## Swagger
+todo
