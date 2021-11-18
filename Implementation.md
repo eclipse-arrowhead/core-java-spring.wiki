@@ -33,7 +33,7 @@ Why MySQL? Beacuse it was developed for speed, and maintains a reputation for be
 * Configuration
 * Data Manager
 * Device Registry
-* Event Handler
+* [Event Handler](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Overview)
 * Gatekeeper
 * Gateway
 * Onboarding
