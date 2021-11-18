@@ -1,4 +1,4 @@
-Service Registry Manadtory Core System provides the data storage functionality where the information related to the Services offered within the Local Cloud is stored.
+Service Registry Manadtory Core System provides the data storage functionality where the information related to the Services offered within the Local Cloud are stored.
 
 ## Specifications
 
