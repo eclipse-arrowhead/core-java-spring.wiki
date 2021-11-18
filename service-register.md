@@ -6,7 +6,7 @@
 ### Service Acces Control
 Available for anyone within the local cloud, but a service provider is allowed to register only its own services. It means that provider system name and certificate common name must match for successful registration.
 
-_**Exception**_ Translator Supporting Core Sytem is allowed to register other services too.
+_Exception:_ Translator Supporting Core Sytem is allowed to register other services too.
 
 ### Service Description
 Registers a service provided by a system.
@@ -104,3 +104,4 @@ Unexpected error: `HTTP 500-Internal Server Error`
 | 4.2.0 | HTTP interface has been implemented |
 | 4.4.0 | HTTP input: "metadata" optional fielad has been added to "providerSystem".
 | 4.4.0 | HTTP output: "metadata" optional fielad has been added to "provider" |
+| 4.4.0 | Service Acces Control: Translator Core System has been added as exception, therefroe it is allowed to register services other than its own ones. |
