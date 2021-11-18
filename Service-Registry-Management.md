@@ -1,1 +1,1 @@
-todo
+See [swagger](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview#swagger)
