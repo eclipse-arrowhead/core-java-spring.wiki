@@ -3,4 +3,3 @@ Service Registry Manadtory Core System provides the data storage functionality w
 ## Specifications
 
 * {placeholder}
-
