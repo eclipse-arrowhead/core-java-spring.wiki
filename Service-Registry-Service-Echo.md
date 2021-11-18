@@ -1,17 +1,20 @@
 ## Service Overview
 
-##### Service Definition
-
+### Service Definition
 **`echo`**
 
-##### Service Description
+### Service Acces Control
+Available for anyone within the local cloud.
 
-Returns a "Got it!" message with the purpose of testing the core service availability.
+### Service Description
+Returns a "Got it!" message with the purpose of testing the core system availability.
 
 ## Service Intrefaces
 
-##### HTTP interface
+### HTTP interface
 
 `GET /serviceregistry/echo`
 
-**output**: string
+_**input**_: -
+
+_**output**_: string
