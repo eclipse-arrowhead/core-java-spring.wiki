@@ -3,7 +3,7 @@
 * [Home](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Home)
 * [Implementation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation)
 
-**GETTING STARTED**
+## GETTING STARTED
 
 **Certificates**
 
@@ -16,7 +16,7 @@
 * [Debian Installer](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Debian-Installer)
 * [Docker](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Docker)
 
-**MANDATORY CORE SYSTEMS**
+## MANDATORY CORE SYSTEMS
 
 **Service Registry**
 * [Service Registry - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview)
@@ -38,7 +38,7 @@
 * [Orchestrator - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Management)
 * [Orchestrator - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Configuration)
 
-**SUPPORTING CORE SYSTEMS**
+## SUPPORTING CORE SYSTEMS
 
 **Event Handler**
 * [Event Handler- Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Overview)
