@@ -48,8 +48,9 @@ _**input**_: json
 }
 ```
 
-_**output**_: json
+_**output**_:
 
+Successful registration: `HTTP 201-Created`, json response:
 ```json
 {
   "id": 0,
@@ -90,9 +91,16 @@ _**output**_: json
 }
 ```
 
+Unsuccessful registration: `HTTP 400-Bad Request`
+
+Authorization issue: `HTTP 401-Unauthorized`
+
+Unexpected error: `HTTP 500-Internal Server Error`
+
 ## Service Changelog
 
 | Release | Change |
 | ------- | ------ |
 | 4.2.0 | HTTP interface has been implemented |
-| 4.4.0 | "metadata" optional fielad has been added to "providerSystem"|
+| 4.4.0 | HTTP input: "metadata" optional fielad has been added to "providerSystem".
+| 4.4.0 | HTTP output: "metadata" optional fielad has been added to "provider" |
