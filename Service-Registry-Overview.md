@@ -1,5 +1,9 @@
 Service Registry Manadtory Core System provides the data storage functionality where the information related to the Services offered within the Local Cloud is stored.
 
+## Specifications
+
+* {placeholder}
+
 ## Provided services
 
 **Client services**
@@ -26,7 +30,3 @@ Services offered only to the specified Core System(s) within the Local Cloud.
 | query-by-system | `not published` |
 | query-by-system-id | `not published` |
 | pull-system | `published` |
-
-## Configuration file
-
-todo
