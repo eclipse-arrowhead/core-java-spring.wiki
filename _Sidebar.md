@@ -41,7 +41,7 @@
 ## SUPPORTING CORE SYSTEMS
 
 **Event Handler**
-* [Event Handler- Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Overview)
-* [Event Handler- Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Services)
-* [Event Handler- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
-* [Event Handler- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
+* [Event Handler - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Overview)
+* [Event Handler - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Services)
+* [Event Handler - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
+* [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
