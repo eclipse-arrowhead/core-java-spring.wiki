@@ -17,6 +17,4 @@ If you wish to generate all Certificates by a script, you can use the scripts in
 
 ### Method C
 
-You can also use the arrowhead script. For this barely any scripting knowledge is needed, just follow the instructions.
-
-[Arrowhead scripts](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/documentation/deb-installer/DEBIAN-INSTALL.md#arrowhead-management-script).
+You can also use the [arrowhead script](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/documentation/deb-installer/DEBIAN-INSTALL.md#arrowhead-management-script). For this barely any scripting knowledge is needed, just follow the instructions.
