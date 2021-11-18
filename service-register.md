@@ -3,7 +3,7 @@
 ### Service Definition
 **`service-register`**
 
-### Service Acces Control
+### Service Access Control
 Available for anyone within the local cloud, but a in case of secure mode service provider is allowed to register only its own services. It means that provider system name and certificate common name must match for successful registration.
 
 _Exception:_ Translator Supporting Core Sytem is allowed to register other services too.
