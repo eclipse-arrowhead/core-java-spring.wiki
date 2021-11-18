@@ -18,3 +18,9 @@ Returns a "Got it!" message with the purpose of testing the core system availabi
 _**input**_: -
 
 _**output**_: string
+
+## Service Changelog
+
+| Release | Change |
+| ------- | ------ |
+| 4.2.0 | HTTP interface has been implemented |
