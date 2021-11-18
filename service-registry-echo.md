@@ -19,6 +19,8 @@ _**input**_: -
 
 _**output**_: string
 
+`"Got it"`
+
 ## Service Changelog
 
 | Release | Change |
