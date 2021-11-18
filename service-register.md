@@ -4,7 +4,7 @@
 **`service-register`**
 
 ### Service Acces Control
-Available for anyone within the local cloud, but a service provider is allowed to register only its own services. It means that provider system name and certificate common name must match for successful registration.
+Available for anyone within the local cloud, but a in case of secure mode service provider is allowed to register only its own services. It means that provider system name and certificate common name must match for successful registration.
 
 _Exception:_ Translator Supporting Core Sytem is allowed to register other services too.
 
@@ -47,6 +47,21 @@ _**input**_: json
   ]
 }
 ```
+
+| Field | Type | Mandatory| Description |
+| ----- | ---- | -------- | ----------- |
+| serviceDefinition | string | yes | Name of the service definition. |
+| providerSystem | object | yes | Represents the system which provides the service. |
+| providerSystem.systemName | string| yes | Name of the provider system. |
+| providerSystem.address| string | yes | Network address of the provider system. |
+| providerSystem.port | string | yes | Port of the provider system. |
+| providerSystem.authenticationInfo| string | no | Public key of the provider system's certificate. |
+| providerSystem.metadata| key-value pairs | no | Additional properties about the provider system. |
+| serviceUri | string | yes | URI of the service |
+| endOfValidity| string | no | Service is available until this UTC timestamp (ISO8601 format). Example: 2011-12-03T10:15:30Z |
+
+
+
 
 _**output**_:
 
