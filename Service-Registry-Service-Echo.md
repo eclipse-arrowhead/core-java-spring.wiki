@@ -1,4 +1,4 @@
-### `echo`
+# `echo`
 Returns a "Got it!" message with the purpose of testing the core service availability.
 
 ##### HTTP interface
