@@ -25,3 +25,6 @@ Go to `core-system/target` folder and execute `java -jar arrowhead-{core-system}
 **Starting the core system automatically:**
 
 Go to the `scripts` folder and execute `start_core_systems.sh` or `start_core_systems.bat` depending on your operating system.
+
+### Video tutorial
+See our [video tutorial](https://www.youtube.com/watch?v=52Up5iDJKx4).
