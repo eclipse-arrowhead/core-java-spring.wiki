@@ -2,9 +2,7 @@
 In particular, the [`docker-compose`](https://docs.docker.com/compose/) utility may with advantage be used during application development to test integration with the Arrowhead Core systems.
 Here, we provide brief instructions on how to install and run both Docker and container images for the Arrowhead Core systems.
 
-### System Requirements
-
-> **Note:** A system with 4GB of RAM is advised. 
+### Requirements
 
 * Docker 
   * [Ubuntu](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
