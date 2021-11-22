@@ -32,7 +32,7 @@ In particular, each folder contains its own `README.md` file with more instructi
 
 > **Note:** Don't forget to set `domain.name` and `domain.port` properties!
 
-Example Docker Compose file is located [here](docker/docker-compose.yml). The interesting part is the volumes section. 
+Example Docker Compose file is located [here](docker/https://github.com/eclipse-arrowhead/core-java-spring/blob/master/docker/docker-compose-4-3-0-amd64.yml). The interesting part is the volumes section. 
 Format is /path/on/your/local/machine:/path/inside/docker/container
 
 You may want to copy the config files elsewhere with the compose file too. If you copy them, please don't forget to change the volume mounting point, but DON'T change the volume mounting point inside the container, otherwise it will start up with default config.
