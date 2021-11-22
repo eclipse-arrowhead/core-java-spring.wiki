@@ -23,7 +23,7 @@ cd docker
 ### Examples
 
 We provide two examples of how Docker containers can be used to host Arrowhead Core systems in this repository.
-The first one is located in the [`docker`](docker) folder and the second one in the [`docker-all`](docker-all) folder.
+The first one is located in the [`docker`](https://github.com/eclipse-arrowhead/core-java-spring/tree/master/docker) folder and the second one in the [`docker-all`](https://github.com/eclipse-arrowhead/core-java-spring/tree/master/docker-all) folder.
 The former example shows how some prebuilt Docker images can be used to bring up networks, while the second describes how a Docker image can be constructed that contains all Arrowhead Core systems.
 Please refer to those folders for more information.
 In particular, each folder contains its own `README.md` file with more instructions.
