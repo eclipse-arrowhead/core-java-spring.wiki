@@ -23,10 +23,10 @@ Specify the database dialect for Java Persistence API.
 Set to true in order to log out the mysql queries. 
 
 ### `spring.jpa.properties.hibernate.format_sql`
-Set to true to log out mysql queries in pretty format. (Effective only when _spring.jpa.show-sql_ is _true_)
+Set to true to log out mysql queries in pretty format. (Effective only when _'spring.jpa.show-sql'_ is _'true'_)
 
 ### `spring.jpa.hibernate.ddl-auto`
-Auto initialization of database tablea. Value must be always _none_.
+Auto initialization of database tablea. Value must be always _'none'_.
 
 ### `server.address`
 todo
