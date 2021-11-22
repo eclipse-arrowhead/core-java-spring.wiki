@@ -140,9 +140,9 @@ To use this script without installing arrowhead on your system follow these step
 
 Create a new, empty directory `mkdir $HOME/arrowhead` and download these files to it.
 
-1. [ahconf.sh](core-commons/src/deb/ahconf.sh)
-2. [arrowhead](core-commons/src/deb/arrowhead)
-3. [arrowhead.cfg](core-commons/src/deb/arrowhead.cfg)
+1. [ahconf.sh](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/core-common/src/deb/ahconf.sh)
+2. [arrowhead](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/core-common/src/deb/arrowhead)
+3. [arrowhead.cfg](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/core-common/src/deb/arrowhead.cfg)
 
 ##### 2. Permissions
 
