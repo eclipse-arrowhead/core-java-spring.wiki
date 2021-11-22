@@ -3,3 +3,6 @@ Management endpoints are available only with [System Operator Certificate](https
 
 ### Swagger
 See [swagger](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview#swagger)
+
+### Endpoints
+todo
