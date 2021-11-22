@@ -2,7 +2,7 @@ Service Registry Mandatory Core System provides the data storage functionality w
 
 ## Specifications
 
-* {placeholder}
+TODO: links for SysDD and SDs
 
 ## Swagger
 todo
