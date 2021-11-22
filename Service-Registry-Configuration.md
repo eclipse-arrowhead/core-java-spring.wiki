@@ -20,13 +20,13 @@ The driver provides the connection to the database and implements the protocol f
 Specify the database dialect for Java Persistence API.
 
 ### `spring.jpa.show-sql`
-todo
+Set to true in order to log out the mysql queries. 
 
 ### `spring.jpa.properties.hibernate.format_sql`
-todo
+Set to true to log out mysql queries in pretty format. (Effective only when _spring.jpa.show-sql_ is _true_)
 
 ### `spring.jpa.hibernate.ddl-auto`
-todo
+Auto initialization of database table. Value must be always _none_.
 
 ### `server.address`
 todo
