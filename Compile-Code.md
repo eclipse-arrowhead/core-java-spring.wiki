@@ -12,7 +12,7 @@ See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Im
 * Go to the `core-java-spring` root folder and execute `mvn install -DskipTests`.
   * By default the test certificates will be built into the executable jar files. If you want your own certificates being built-in, then create and place them into the proper folders `{core-system}/src/main/resources/certificates` before executing the above mentioned maven command.
 * After the build is complete, the executable jars with the appropriate `application.properites` [configuration file](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#system-configuration) will be available in their directory: `{core-system}/target`.
-* Go to the `scripts` folder and execute `mysql -u {username} -p <create_empty_arrowhead_db.sql` in order to create the database.
+* Go to the `scripts` folder and execute `mysql -u {username} -p <create_empty_arrowhead_db.sql` command in order to create the database.
 
 ### Start the core systems
 
