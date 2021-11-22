@@ -4,6 +4,57 @@ The system configuration properties can be found in the `application.properties`
 
 _Note:_ During the build process this file is going to be built into the executable jar, but also going to be copied next the jar file. Any modification in the configuration file located next to the executable jar file will overide the built in configuration property value.
 
+### `spring.datasource.url`
+URL to the database.
+
+### `spring.datasource.username`
+Username to the database.
+
+### `spring.datasource.password`
+Password to the database.
+
+### `spring.datasource.driver-class-name`
+The driver provides the connection to the database and implements the protocol for transferring the query and result between client and database.
+
+### `spring.jpa.database-platform`
+Specify the database dialect for Java Persistence API.
+
+### `spring.jpa.show-sql`
+todo
+
+### `spring.jpa.properties.hibernate.format_sql`
+todo
+
+### `spring.jpa.hibernate.ddl-auto`
+todo
+
+### `server.address`
+todo
+
+### `server.port`
+todo
+
+### `domain.name`
+todo
+
+### `domain.port`
+todo
+
+### `core_system_name`
+todo
+
+### `log_all_request_and_response`
+todo
+
+### `ping_scheduled`
+todo
+
+### `ping_timeout`
+todo
+
+### `ping_interval`
+todo
+
 ### `ttl_scheduled`
 todo
 
