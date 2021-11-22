@@ -3,7 +3,7 @@ Services offered to anyone within the Local Cloud.
 
 | service | |
 | ----- | ----------- |
-| [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Service-Echo) | `not published` |
+| [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-registry-echo) | `not published` |
 | [service-register](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service‐register) | `published` |
 | service-unregister | `published` |
 | register-system | `published` |
