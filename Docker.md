@@ -73,4 +73,4 @@ The following guide describes step by step, how to include your own certificates
 ### Troubleshooting
 
 Q: MySQL won't start. What did went wrong? <br />
-A: Probably you missed to copy the init SQL script next to the compose file, or you have a typo in its name. Solution: [https://github.com/arrowhead-f/core-java-spring/issues/105](https://github.com/arrowhead-f/core-java-spring/issues/105)
+A: Probably you missed to copy the init SQL script next to the compose file, or you have a typo in its name. Solution: [https://github.com/eclipse-arrowhead/core-java-spring/issues/105](https://github.com/arrowhead-f/core-java-spring/issues/105)
