@@ -1,0 +1,27 @@
+### Requirements
+
+* Make sure you have the proper version of Java installed.
+* Make sure you have the proper version of Maven installed.
+* Make sure you have the proper version of MySQL installed.
+
+See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation#technology-stack).
+
+### Compile the source code
+
+* Download or clone the source code.
+* Go to the `core-java-spring` root folder and execute `mvn install -DskipTests`
+  * By default the test certificates will be built into the executable jar files. If you want your own certificates being built-in, then create and place them into the proper folders `{core-system}/src/main/resources/certificates` before executing the above mentioned maven command.
+* After the build is complete, the executable jars with the appropriate `application.properites` [configuration file](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#system-configuration) will be available in their directory: `{core-system}/target`.
+
+### Start the core systems
+
+* Make sure you have the proper values in the [configuration file](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#system-configuration) before starting the required core systems. 
+* Note that always the Service Registry Core System have to be started first. The other ones should be started only when Service Registry is up and running.
+
+**Starting the core systems manually:**
+
+Go to `core-system/target` folder and execute `java -jar arrowhead-{core-system}-{version}.jar`
+
+**Starting the core system automatically:**
+
+Go to the `scripts` folder and execute `start_core_systems.sh` or `start_core_systems.bat` depending on your operating system.
