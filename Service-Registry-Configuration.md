@@ -79,5 +79,38 @@ todo
 ### `allow_non_routable_addressing`
 todo
 
+### `server.ssl.enabled`
+todo
+
+### `server.ssl.key-store-type`
+todo
+
+### `server.ssl.key-store`
+todo
+
+### `server.ssl.key-store-password`
+todo
+
+### `server.ssl.key-alias`
+todo
+
+### `server.ssl.key-password`
+todo
+
+### `server.ssl.client-auth`
+todo
+
+### `server.ssl.trust-store-type`
+todo
+
+### `server.ssl.trust-store`
+todo
+
+### `server.ssl.trust-store-password`
+todo
+
+### `disable.hostname.verifier`
+todo
+
 ## Logging Configuration
 todo
