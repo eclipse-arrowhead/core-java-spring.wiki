@@ -8,13 +8,13 @@ Services offered to anyone within the Local Cloud.
 | service-unregister | `published` |
 | register-system | `published` |
 | unregister-system | `published` |
+| query | `not published` |
 
 ## Private services
 Services offered only to the specified Core System(s) within the Local Cloud.
 
 | service | |
 | ----- | ----------- |
-| query | `not published` |
 | query-multi | `not published` |
 | query-all | `not published` |
 | query-by-system | `not published` |
