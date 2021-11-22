@@ -1,8 +1,8 @@
 ### Requirements
 
-* Make sure you have the proper version of Java installed.
-* Make sure you have the proper version of Maven installed.
-* Make sure you have the proper version of MySQL installed.
+* Make sure you have the proper version of **Java** installed.
+* Make sure you have the proper version of **Maven** installed.
+* Make sure you have the proper version of **MySQL** installed.
 
 See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation#technology-stack).
 
