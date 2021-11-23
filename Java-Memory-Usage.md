@@ -6,7 +6,7 @@ The default values for `Xmx` is based on the physical memory of the machine. Fro
 
 ### Customized Memory Usage
 
-Use these java command-line parameters to control the RAM use of application:
+Use these java command-line parameters to control the memory usage:
 
 * Use `-Xmx` to specify the maximum heap size
 * Use `-Xms` to specify the initial Java heap size
