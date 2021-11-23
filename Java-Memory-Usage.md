@@ -12,6 +12,6 @@ Use these java command-line parameters to control the RAM use of application:
 * Use -Xms to specify the initial Java heap size
 * Use -Xss to set the Java thread stack size
 
-Use this syntax to specify the amount of memory the JVM should use:
+Use this syntax to specify the amount of memory the JVM should use when starting a core system:
 
 `java -jar arrowhead-{core-system}-{version}.jar -Xms64M -Xmx1G`
