@@ -16,4 +16,4 @@ Use this syntax to specify the amount of memory the JVM should use when starting
 
 `java -jar arrowhead-{core-system}-{version}.jar -Xms64M -Xmx1G` -> _The allocated memory is minimum 64 megabytes and maximum 1 gigabyte_
 
-> _Note:_ A lower Xmx value will cause a decrease in performance due to JVM has to force frequent garbage collections in order to free up space, also if the Xmx value is lower than the amount of live data, it might trigger OutOfMemoryError.
+> _**Note:**_ A lower Xmx value will cause a decrease in performance due to JVM has to force frequent garbage collections in order to free up space, also if the Xmx value is lower than the amount of live data, it might trigger OutOfMemoryError.
