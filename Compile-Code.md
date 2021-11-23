@@ -23,7 +23,7 @@ See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Im
 
 Go to `core-system/target` folder and execute `java -jar arrowhead-{core-system}-{version}.jar`
 
-> _Hint:_ [customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+> _**Hint:**_ [customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
 
 **Starting the core system automatically:**
 
