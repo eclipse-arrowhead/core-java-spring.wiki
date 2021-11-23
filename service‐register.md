@@ -21,7 +21,7 @@ _Related `application.properties` configurations:_
 * [allow_self_addressing](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#allow_self_addressing)
 * [allow_non_routable_addressing](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#allow_non_routable_addressing)
 
-## Service Intrefaces
+## Service Interfaces
 
 ### HTTP interface
 
