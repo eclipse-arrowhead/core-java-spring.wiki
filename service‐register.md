@@ -27,7 +27,7 @@ _Related `application.properties` configurations:_
 
 `POST /serviceregistry/register`
 
-_**input**_: json
+_**input**_: JSON
 
 ```json
 {
@@ -78,7 +78,7 @@ _**input**_: json
 
 _**output**_:
 
-Successful registration: `HTTP 201-Created`, json response:
+Successful registration: `HTTP 201-Created`, JSON response:
 ```json
 {
   "id": 0,
