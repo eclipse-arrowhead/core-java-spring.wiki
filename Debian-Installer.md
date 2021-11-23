@@ -245,6 +245,8 @@ A new directory is generated in your current directory which is named RELAY_NAME
 
 ### Other hints
 
+[Customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+
 Log files (log4j2) are available in: `/var/log/arrowhead/*`
 
 Output from systems are available with: `journalctl -u arrowhead-*.service`
