@@ -2,7 +2,7 @@ The Maximum Java Heap Size is the maximum amount of memory that Java application
 
 ### Deafult Memory Usage
 
-The default values for Xmx is based on the physical memory of the machine. From Java 11 the Xmx value is 25% of the available memory with a maximum of 25 GB. However, where there is 2 GB or less of physical memory, the value set is 50% of available memory with a minimum value of 16 MB and a maximum value of 512 MB.
+The default values for `Xmx` is based on the physical memory of the machine. From Java 11 the `Xmx` value is 25% of the available memory with a maximum of 25 GB. However, where there is 2 GB or less of physical memory, the value set is 50% of available memory with a minimum value of 16 MB and a maximum value of 512 MB.
 
 ### Customized Memory Usage
 
