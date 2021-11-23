@@ -1,4 +1,4 @@
-The Maximum Java Heap Size (`Xmx`) is the maximum amount of memory that Java application can uses.
+The Maximum Java Heap Size (**Xmx**) is the maximum amount of memory that Java application can uses.
 
 ### Deafult Memory Usage
 
