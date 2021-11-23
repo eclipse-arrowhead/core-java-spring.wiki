@@ -14,8 +14,8 @@ Use these java command-line parameters to control the memory usage:
 
 **Example** to specify the amount of memory the JVM should use when starting a core system:
 
-`java -jar arrowhead-{core-system}-{version}.jar -Xms64M -Xmx1G`
+`java -jar arrowhead-{core-system}-{version}.jar -Xms128M -Xmx1G`
 
-_JVM will startup with 64 megabytes of memory and will allow the process to use up to 1 gigabyte of memory_
+_JVM will startup with 128 megabytes of memory and will allow the process to use up to 1 gigabyte of memory_
 
 > _**Note:**_ The higher traffic is expected, the more memory will be necessary. A lower Xmx value will cause a decrease in performance due to JVM has to force frequent garbage collections in order to free up space, also if the Xmx value is lower than the amount of live data, it might trigger OutOfMemoryError.
