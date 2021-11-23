@@ -14,7 +14,7 @@ Why Spring? Because it brings together years of wisdom in the form of design pat
 
 Why Maven? Because it is one of the most popular build tools in Java, designed to take much of the hard work out of the build process. Maven uses a declarative approach, where the project structure and contents are described, rather than the task-based approach used in Ant or in traditional make files, for example.
 
-**Database Management System:** [MySQL 5.7+](https://www.mysql.com/)
+**Database Management System:** [MySQL 5.7](https://www.mysql.com/)
 
 Why MySQL? Beacuse it was developed for speed, and maintains a reputation for being fast, even if this may come at the expense of some additional features. It is also known for its reliability, backed by a large community of programmers that have put the code through tough testing over the years. 
 
