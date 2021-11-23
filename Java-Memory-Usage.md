@@ -11,7 +11,7 @@ The default value for `Xss` is 320 KB for 31-bit or 32-bit JVMs and 1024 KB for 
 Use these java command-line parameters to control the memory usage:
 
 * Use `-Xmx` to specify the maximum heap size
-* Use `-Xms` to specify the initial Java heap size
+* Use `-Xms` to specify the initial/minimum Java heap size
 * Use `-Xss` to set the Java thread stack size
 
 **Example** to specify the amount of memory the JVM should use when starting a core system:
