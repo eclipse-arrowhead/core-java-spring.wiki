@@ -8,12 +8,12 @@ The default values for `Xmx` is based on the physical memory of the machine. Fro
 
 Use these java command-line parameters to control the RAM use of application:
 
-* Use -Xmx to specify the maximum heap size
-* Use -Xms to specify the initial Java heap size
-* Use -Xss to set the Java thread stack size
+* Use `-Xmx` to specify the maximum heap size
+* Use `-Xms` to specify the initial Java heap size
+* Use `-Xss` to set the Java thread stack size
 
 Use this syntax to specify the amount of memory the JVM should use when starting a core system:
 
-`java -jar arrowhead-{core-system}-{version}.jar -Xms64M -Xmx1G`
+`java -jar arrowhead-{core-system}-{version}.jar -Xms64M -Xmx1G` -> _The allocated memory is minimum 64 megabytes and maximum 1 gigabyte_
 
 > _Note:_ A lower Xmx value will cause a decrease in performance due to JVM has to force frequent garbage collections in order to free up space, also if the Xmx value is lower than the amount of live data, it might trigger OutOfMemoryError.
