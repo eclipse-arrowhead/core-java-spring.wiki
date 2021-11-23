@@ -43,3 +43,7 @@
 * [Event Handler - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Services)
 * [Event Handler - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
 * [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
+
+## HINTS
+
+* [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
