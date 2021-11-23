@@ -1,4 +1,4 @@
-The Java heap is the area of memory used to store objects instantiated by applications running on the Java Virtual Machine (JVM). The Maximum Java Heap Size (**Xmx**) is the maximum amount of memory that Java application can uses.
+The Java heap is the area of memory used to store objects instantiated by the applications running on the Java Virtual Machine (JVM). The Maximum Java Heap Size (**Xmx**) is the maximum amount of memory that Java application can uses.
 
 ### Deafult Memory Usage
 
