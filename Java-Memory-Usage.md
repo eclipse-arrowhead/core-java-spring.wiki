@@ -1,4 +1,4 @@
-The Java heap is the area of memory used to store objects instantiated by the applications running on the Java Virtual Machine (JVM). The Maximum Java Heap Size (**Xmx**) is the maximum amount of memory that a Java application can use. Objects in the heap can be shared between threads. Each thread in a Java application has its own stack (**Xss**). The stack is also used to hold return addresses, function/method call arguments, etc.
+The Java heap is the area of memory used to store objects instantiated by the applications running on the Java Virtual Machine (JVM). The Maximum Java Heap Size (**Xmx**) is the maximum amount of memory that a Java application can use. Objects in the heap can be shared between threads. Each thread in a Java application has its own stack (**Xss**). The stack is also used to hold return addresses, function/method call arguments, etc. JVM also keeps track of metadata of the classes (**MaxMetaspaceSize**) which have been loaded sparated from the main Java heap.
 
 ### Deafult Memory Usage
 
@@ -10,9 +10,10 @@ The default value for `Xss` is 320 KB for 31-bit or 32-bit JVMs and 1024 KB for 
 
 Use these java command-line parameters to control the memory usage:
 
-* Use `-Xmx` to specify the maximum heap size
+* Use `-Xmx` to specify the maximum Java heap size
 * Use `-Xms` to specify the initial/minimum Java heap size
 * Use `-Xss` to set the Java thread stack size
+* Use `-XX:MaxMetaspaceSize` to set the maximum size of the Metaspace.
 
 **Example** to specify the amount of memory the JVM should use when starting a core system:
 
