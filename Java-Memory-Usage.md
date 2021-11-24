@@ -6,6 +6,8 @@ The default values for `Xmx` is based on the physical memory of the machine. Fro
 
 The default value for `Xss` is 320 KB for 31-bit or 32-bit JVMs and 1024 KB for 64-bit JVMs.
 
+The `-XX:MaxMetaspaceSize` is unlimited by default.
+
 ### Customized Memory Usage
 
 Use these java command-line parameters to control the memory usage:
