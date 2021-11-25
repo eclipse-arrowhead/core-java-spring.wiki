@@ -114,3 +114,5 @@ todo
 
 ## Logging Configuration
 todo
+
+`Dlog4j.configurationFile={external-file}`
