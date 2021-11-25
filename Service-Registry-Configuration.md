@@ -115,4 +115,4 @@ todo
 ## Logging Configuration
 todo
 
-`Dlog4j.configurationFile={external-file}`
+`-Dlog4j.configurationFile={external-file}`
