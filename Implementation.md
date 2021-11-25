@@ -41,3 +41,6 @@ Why MySQL? Beacuse it was developed for speed, and maintains a reputation for be
 * Quality Of Service Monitor
 * System Registry
 * Time Manager
+
+## Interactive API Documentation - Swagger UI
+[Swagger](https://swagger.io/) is an Interface Description Language for describing RESTful APIs expressed using JSON. Core Systems are implementing Swagger UI in order to generate interactive API documentation that lets you try out the API calls directly in the browser. When a Core System is up and running, than Swagger UI is available at `{address}:{port}/swagger-ui.html`. In case of secure mode the [System Operator Certificate](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview#system-operator-certificate) will be required to load by the browser.
