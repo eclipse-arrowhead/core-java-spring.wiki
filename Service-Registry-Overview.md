@@ -6,6 +6,3 @@ TODO: links for SysDD and SDs
 
 ## Database
 todo
-
-## Swagger
-todo
