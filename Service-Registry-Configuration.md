@@ -26,7 +26,7 @@ Set to true in order to log out the mysql queries.
 Set to true to log out mysql queries in pretty format. (Effective only when _'spring.jpa.show-sql'_ is _'true'_)
 
 ### `spring.jpa.hibernate.ddl-auto`
-Auto initialization of database tablea. Value must be always _'none'_.
+Auto initialization of database tables. Value must be always _'none'_.
 
 ### `server.address`
 todo
