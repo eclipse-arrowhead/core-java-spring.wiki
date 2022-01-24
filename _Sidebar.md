@@ -47,3 +47,4 @@
 ## HINTS
 
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+* [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
