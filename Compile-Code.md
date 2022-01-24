@@ -14,6 +14,8 @@ See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Im
 * After the build is complete, the executable jars with the appropriate `application.properites` [configuration file](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#system-configuration) will be available in their directory: `{core-system}/target`.
 * Go to the `scripts` folder and execute `mysql -u {username} -p <create_empty_arrowhead_db.sql` command in order to create the database.
 
+> _**Hint:**_ [compile only one module](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
+
 ### Start the core systems
 
 * Make sure you have the proper values in the [configuration file](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#system-configuration) before starting the required core systems. 
