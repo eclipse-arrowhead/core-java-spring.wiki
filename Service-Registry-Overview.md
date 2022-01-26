@@ -2,7 +2,8 @@ Service Registry Mandatory Core System provides the data storage functionality w
 
 ## Specifications
 
-TODO: abstact latex pdf document links for SysD
+* System Description v4.3.x
+* [System Description v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/serviceregistry_sysd.pdf)
 
 ## Database
 todo
