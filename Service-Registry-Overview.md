@@ -2,5 +2,12 @@ Service Registry Mandatory Core System provides the data storage functionality w
 
 ## Specifications
 
-* System Description v4.3.x (not available)
-* [System Description v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/serviceregistry_sysd.pdf) (ongoing)
+#### System Description
+* SysD v4.2.x (not available)
+* SysD v4.3.x (not available)
+* [SysD v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/serviceregistry_sysd.pdf) (ongoing)
+
+#### System Design Description
+* SysDD v4.2.x (not available)
+* SysDD v4.3.x (not available)
+* [SysDD v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/serviceregistry_sysdd.pdf) (ongoing)
