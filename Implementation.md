@@ -2,7 +2,7 @@ The `core-java-spring` project is the first implementation of Eclipse Arrowhead.
 
 ## Technology Stack
 
-**Programming Language:** [Java 11+](https://www.oracle.com/java/technologies/downloads/#java11)
+**Programming Language:** [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
 
  Why java? Because it is platform-independent as much as possible. When a computer has the Java Runtime Environment (JRE) installed, a Java program can run on it. Most types of computers are compatible with a JRE including PCs running on Windows, Macintosh computers, Unix or Linux computers, and large mainframe computers.
 
