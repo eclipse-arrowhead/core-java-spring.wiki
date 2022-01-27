@@ -11,6 +11,10 @@ _Exception:_ Translator Supporting Core Sytem is allowed to register other servi
 ### Service Description
 Registers a service provided by a system.
 
+* SD v4.2.x (not available)
+* SD v4.3.x (not available)
+* [SD v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/service-register_sd.pdf) (ongoing)
+
 _Related `application.properties` configurations:_
 * [ttl_scheduled](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#ttl_scheduled)
 * [ttl_interval](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#ttl_interval)
@@ -24,9 +28,9 @@ _Related `application.properties` configurations:_
 ## Interface Design Description
 
 #### HTTP/TLS/JSON
-* SysD v4.2.x (not available)
-* SysD v4.3.x (not available)
-* [SysD v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/service-register_idd.pdf) (ongoing)
+* IDD v4.2.x (not available)
+* IDD v4.3.x (not available)
+* [IDD v4.4.x](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/service-register_idd.pdf) (ongoing)
 
 ## Service Changelog
 
