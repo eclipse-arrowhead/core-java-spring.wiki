@@ -47,37 +47,37 @@ Name of the system. Must be always ’SERVICEREGISTRY’.
 Set to ’true’ in order to show all request/response in debug log.
 
 ### `ping_scheduled`
-todo
+f ’true’ the service providers will be pinged in a fixed time interval and service offerings will be removedwhere the provider was not available.
 
 ### `ping_timeout`
-todo
+How much time the system should wait for the ping response (in milliseconds).
 
 ### `ping_interval`
-todo
+How frequently should the ping happen, in minutes.
 
 ### `ttl_scheduled`
-todo
+If ’true’ the service offerings will be automatically removed, where the endOfValidity timestamp field is inthe past, meaning the offering expired.
 
 ### `ttl_interval`
-todo
+How frequently the database should be checked for expired services, in minutes.
 
 ### `use_strict_service_intf_name_verifier`
-todo
+Interface names has to follow this format PROTOCOL-SECURITY-FORMAT, where security can beSECURE or INSECURE and protocol and format must be a sequence of letters, numbers and underscore.A regexp checker will verify that.  If this setting is set to true then the PROTOCOL and FORMAT mustcome from a predefined set.
 
 ### `use_strict_service_definition_verifier`
-todo
+If ’true’, service definitions has to follow these rules: They only contains letters (english alphabet), numbersand dash (-), and have to start with a letter (also cannot end with dash).
 
 ### `use_network_address_detector`
-todo
+If ’true’, address detection from HttpServletRequest will be performed at the time of systems and serviceregistration/unregistration.
 
 ### `filter_proxy_addresses`
-todo
+Comma separated list representing the possible proxy servers like load-balancer etc... before ServiceReg-istry.
 
 ### `allow_self_addressing`
-todo
+If ’true’, the registration of systems with self-addressing IPv4, IPv6 and no-type addresses are allowed. Incase of self-addressing addresses the IP packets cannot be directed from one device to another.
 
 ### `allow_non_routable_addressing`
-todo
+If ’true’, the registration of systems with non-routable IPv4 and IPv6 addresses are allowed. In case ofnon-routable addresses the IP packets cannot be directed from one network to another.
 
 ### `server.ssl.enabled`
 Set to ’false’ in order to disable https mode.
