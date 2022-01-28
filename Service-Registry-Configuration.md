@@ -121,3 +121,15 @@ The logging configuration properties can be found in the `log4j2.xml` file locat
 _Note:_ During the build process this file is going to be built into the executable jar, but it is also possible to override it from by an external file. For that use the following command when starting the system:
 
 `java -jar ... -Dlog4j.configurationFile={external-file}`
+
+### `JDBC_LEVEL`
+
+Set this to change the level of log messages in the database. Levels: ALL, TRACE, DEBUG, INFO, WARN, ERROR, FATAL, OFF.
+
+### `CONSOLE_FILE_LEVEL`
+
+Set this to change the level of log messages in consol and the log file. Levels: ALL, TRACE, DEBUG, INFO, WARN, ERROR, FATAL, OFF.
+
+### `LOG_DIR`
+
+Set this to change the directory of log files.
