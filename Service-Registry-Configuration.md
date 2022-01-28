@@ -29,22 +29,22 @@ Set to true to log out mysql queries in pretty format. (Effective only when _'sp
 Auto initialization of database tables. Value must be always _'none'_.
 
 ### `server.address`
-todo
+IP address of the server.
 
 ### `server.port`
-todo
+Port number of the server.
 
 ### `domain.name`
-todo
+Set this when the system is available via domain name within the network.
 
 ### `domain.port`
-todo
+Set this when the system is available via domain port within the network.
 
 ### `core_system_name`
-todo
+Name of the system. Must be always ’SERVICEREGISTRY’.
 
 ### `log_all_request_and_response`
-todo
+Set to ’true’ in order to show all request/response in debug log.
 
 ### `ping_scheduled`
 todo
