@@ -80,37 +80,37 @@ todo
 todo
 
 ### `server.ssl.enabled`
-todo
+Set to ’false’ in order to disable https mode.
 
 ### `server.ssl.key-store-type`
-todo
+Type of the key store.
 
 ### `server.ssl.key-store`
-todo
+Path to the key store.
 
 ### `server.ssl.key-store-password`
-todo
+Password to the key store.
 
 ### `server.ssl.key-alias`
-todo
+Alias name of the certificate.
 
 ### `server.ssl.key-password`
-todo
+Password to the certificate.
 
 ### `server.ssl.client-auth`
-todo
+Must be always ’need’ which means that SSL client authentication is necessary when SSL is enabled..
 
 ### `server.ssl.trust-store-type`
-todo
+Type of the trust store.
 
 ### `server.ssl.trust-store`
-todo
+Path to trust store.
 
 ### `server.ssl.trust-store-password`
-todo
+Password to trust store.
 
 ### `disable.hostname.verifier`
-todo
+If true, http client does not check whether the hostname is match one of the server’s SAN in its certificate.
 
 ## Logging Configuration
 todo
