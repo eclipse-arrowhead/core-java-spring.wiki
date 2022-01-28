@@ -30,7 +30,7 @@ _Related `application.properties` configurations:_
 #### HTTP/TLS/JSON
 * IDD v4.2.x RELEASE (not available)
 * IDD v4.3.x RELEASE (not available)
-* [IDD v4.4.xRELEASE](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/service-register_idd.pdf) (ongoing)
+* [IDD v4.4.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/sr-documentation/serviceregistry/docs/v4.4.0/service-register_idd.pdf) (ongoing)
 
 ## Service Changelog
 
