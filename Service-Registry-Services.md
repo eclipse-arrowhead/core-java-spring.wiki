@@ -1,22 +1,21 @@
-## Client services
-Services offered to anyone within the Local Cloud.
+## Services produced
 
-| service | |
-| ----- | ----------- |
-| [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-registry-echo) | `not published` |
-| [service-register](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service‐register) | `published` |
-| service-unregister | `published` |
-| register-system | `published` |
-| unregister-system | `published` |
-| query | `not published` |
+| service | scope | published |
+| ----- | ----------- | ------ |
+| [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-registry-echo) | Application + Core Systems | no |
+| [service-register](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service‐register) | Application + Core Systems | yes |
+| service-unregister | Application + Core Systems | yes |
+| register-system | Application + Core Systems | yes |
+| unregister-system | Application + Core Systems | yes|
+| query | Application + Core Systems | no |
+| query-multi | Core Systems | no |
+| query-all | Core Systems | no |
+| query-by-system | Core Systems | no |
+| query-by-system-id | Core Systems | no |
+| pull-system | Core Systems | yes |
 
-## Private services
-Services offered only to the specified Core System(s) within the Local Cloud.
+## Services consumed
 
-| service | |
-| ----- | ----------- |
-| query-multi | `not published` |
-| query-all | `not published` |
-| query-by-system | `not published` |
-| query-by-system-id | `not published` |
-| pull-system | `published` |
+| service | system | interface|
+| ----- | ----------- | ------ |
+| - | - | - |
