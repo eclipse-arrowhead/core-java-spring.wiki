@@ -118,9 +118,7 @@ If true, http client does not check whether the hostname is match one of the ser
 
 The logging configuration properties can be found in the `log4j2.xml` file located at `{core-system}/src/main/resources` folder.
 
-_Note:_ During the build process this file is going to be built into the executable jar, but it is also possible to override it from by an external file. For that use the following command when starting the system:
-
-`java -jar ... -Dlog4j.configurationFile={external-file}`
+_Note:_ During the build process this file is going to be built into the executable jar, but it is also possible to override it from by an external file. For that use the following command when starting the system: `java -jar ... -Dlog4j.configurationFile={external-file}`
 
 ### `JDBC_LEVEL`
 
