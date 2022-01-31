@@ -3,23 +3,19 @@
 ### Service Definition
 **`echo`**
 
-### Service Acces Control
-Available for anyone within the local cloud.
-
 ### Service Description
 Returns a "Got it!" message with the purpose of testing the core system availability.
 
-## Service Intrefaces
+* SD v4.2.x RELEASE (not available)
+* SD v4.3.x RELEASE (not available)
+* SD v4.4.x RELEASE (not available)
 
-### HTTP interface
+## Interface Design Description
 
-`GET /serviceregistry/echo`
-
-_**input**_: -
-
-_**output**_: string
-
-`"Got it"`
+#### HTTP/TLS/JSON
+* IDD v4.2.x RELEASE (not available)
+* IDD v4.3.x RELEASE (not available)
+* IDD v4.4.x RELEASE (not available)
 
 ## Service Changelog
 
