@@ -11,7 +11,7 @@ Make sure you have
 
 1) **Fork (and not clone) the project repository.**
    - [Working with forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks)
-2) **Create a new branch in your fork for your contribution.**  
+2) **Create a new branch in your fork and from the `development` branch for your contribution.**  
    _(Creating and pushing new branches within a cloned repository is allowed only for official [Committers](https://projects.eclipse.org/projects/iot.arrowhead/who))_
 3) **Take care of coding clean!**
    - [Clean coding in Java](https://www.baeldung.com/java-clean-code)
