@@ -2,7 +2,7 @@
 
 Make sure you have 
 * existing Eclipse Foundation Account,
-* the Eclipse Contributor Agreement signed off,
+* the Eclipse Contributor Agreement signed,
 * your local Git client properly configured.
 
 [Learn more](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Eclipse-Contributor-Agreement)
