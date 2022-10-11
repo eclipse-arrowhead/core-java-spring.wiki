@@ -19,7 +19,9 @@ Make sure you have
 4) **Make sure you have a working contribution**
    - Write unit tests
    - Run several test scenario
-5) **Rise a Pull Request from your fork to the `development` branch of the original project repository.**
+5) **Make sure you are not using restricted third party library**
+   - After the project build has been finished, you will find a summary about the used libraries in the `\target\dash\summary` file. Look for your newly added libraries and make sure they are not restricted.  
+6) **Rise a Pull Request from your fork to the `development` branch of the original project repository.**
    - [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
-6) **Wait for the review.**
-7) **Deal with the requested fixes if any.**
+7) **Wait for the review.**
+8) **Deal with the requested fixes if any.**
