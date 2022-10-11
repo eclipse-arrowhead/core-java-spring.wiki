@@ -20,7 +20,7 @@
 **How to contribute?**
 
 * [Eclipse Contributor Agreement](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Eclipse-Contributor-Agreement)
-* [Create Contribution](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Eclipse-Contributor-Agreement)
+* [Create Contributions](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Create-Contributions)
 
 ## MANDATORY CORE SYSTEMS
 
