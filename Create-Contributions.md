@@ -16,7 +16,10 @@ Make sure you have
 3) **Take care of coding clean!**
    - [Clean coding in Java](https://www.baeldung.com/java-clean-code)
    - [A short summary of Java coding best practices](https://rhamedy.medium.com/a-short-summary-of-java-coding-best-practices-31283d0167d3)
-4) **Rise a Pull Request from your fork to the `development` branch of the original project repository.**
+4) **Make sure you have a working contribution**
+   - Write unit tests
+   - Run several test scenario
+5) **Rise a Pull Request from your fork to the `development` branch of the original project repository.**
    - [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
-5) **Wait for the review.**
-6) **Deal with the requested fixes if any.**
+6) **Wait for the review.**
+7) **Deal with the requested fixes if any.**
