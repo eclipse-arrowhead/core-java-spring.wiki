@@ -25,3 +25,4 @@ Make sure you have
    - [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 7) **Wait for the review.**
 8) **Deal with the requested fixes if any.**
+9) **When your Pull Request is approved, then it will be merged by a committer and will be contained by the coming release**
