@@ -4,7 +4,7 @@
 | ----- | ----------- | ------ |
 | [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-registry-echo) | Application + Core Systems | no |
 | [service-register](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service‐register) | Application + Core Systems | yes |
-| service-unregister | Application + Core Systems | yes |
+| [service-unregister](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-unregister) | Application + Core Systems | yes |
 | register-system | Application + Core Systems | yes |
 | unregister-system | Application + Core Systems | yes|
 | query | Application + Core Systems | no |
