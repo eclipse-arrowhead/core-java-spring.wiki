@@ -8,7 +8,7 @@ Registers the services provided by a system.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
-* [SD v4.4.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.4.0/unregister-systemr_sd.pdf) (ongoing)
+* [SD v4.4.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.4.0/unregister-system_sd.pdf) (ongoing)
 
 _Related `application.properties` configurations:_
 * [use_network_address_detector](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration#use_network_address_detector)
