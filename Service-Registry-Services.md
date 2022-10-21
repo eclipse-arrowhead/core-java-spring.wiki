@@ -7,7 +7,7 @@
 | [service-unregister](https://github.com/eclipse-arrowhead/core-java-spring/wiki/service-unregister) | Application + Core Systems | yes |
 | [register-system](https://github.com/eclipse-arrowhead/core-java-spring/wiki/register-system) | Application + Core Systems | yes |
 | [unregister-system](https://github.com/eclipse-arrowhead/core-java-spring/wiki/unregister-system) | Application + Core Systems | yes|
-| query | Application + Core Systems | no |
+| [query](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query) | Application + Core Systems | no |
 | query-multi | Core Systems | no |
 | query-all | Core Systems | no |
 | query-by-system | Core Systems | no |
