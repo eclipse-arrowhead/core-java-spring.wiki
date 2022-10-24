@@ -4,7 +4,7 @@
 **`query-multi`**
 
 ### Service Description
-Look-up for services.
+Look-up for multiple services by one request.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
