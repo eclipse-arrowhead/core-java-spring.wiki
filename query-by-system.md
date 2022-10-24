@@ -22,4 +22,4 @@ Look-up for a specific system based on system parameters.
 | Release | Change |
 | ------- | ------ |
 | 4.2.0 | HTTP interface has been implemented |
-| 4.4.0 | HTTP input: "metadata" optional field has been added to input json.
+| 4.4.0 | HTTP input: "metadata" optional field has been added to input and output json.
