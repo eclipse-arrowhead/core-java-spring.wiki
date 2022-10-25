@@ -29,6 +29,4 @@ _Related `application.properties` configurations:_
 | Release | Change |
 | ------- | ------ |
 | 4.2.0 | HTTP interface has been implemented |
-| 4.4.0 | HTTP input: "address" query param has been added |
-| 4.4.0 | HTTP input: "port" query param has been added |
-| 4.5.0 | HTTP input: "service_uri" query param has been added |
+| 4.4.0 | HTTP input: "service_uri" query param has been added |
