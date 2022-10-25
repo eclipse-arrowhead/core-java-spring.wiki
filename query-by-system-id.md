@@ -4,7 +4,7 @@
 **`query-by-system-id`**
 
 ### Service Description
-Look-up for a specific system based on system parameters.
+Look-up for a specific system based on system record id.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
