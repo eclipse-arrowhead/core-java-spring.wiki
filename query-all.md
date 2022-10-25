@@ -4,7 +4,7 @@
 **`query-all`**
 
 ### Service Description
-Look-up for multiple services by one request.
+Get data about all service instance by one request.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
