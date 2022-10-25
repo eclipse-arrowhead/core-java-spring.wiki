@@ -27,5 +27,4 @@ _Related `application.properties` configurations:_
 
 | Release | Change |
 | ------- | ------ |
-| 4.2.0 | HTTP interface has been implemented |
-| 4.4.0 | HTTP input: "metadata" optional field has been added. |
+| 4.4.0 | HTTP interface has been implemented |
