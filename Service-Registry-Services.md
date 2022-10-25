@@ -12,7 +12,7 @@
 | [query-all](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-all) | Core Systems | no |
 | [query-by-system](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-by-system) | Core Systems | no |
 | [query-by-system-id](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-by-system-id) | Core Systems | no |
-| pull-system | Core Systems | yes |
+| [pull-system](https://github.com/eclipse-arrowhead/core-java-spring/wiki/pull-systems) | Core Systems | yes |
 
 ## Services consumed
 
