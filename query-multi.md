@@ -21,4 +21,4 @@ Look-up for multiple services by one request.
 
 | Release | Change |
 | ------- | ------ |
-| 4.6.0 | HTTP interface has been implemented |
+| 4.2.0 | HTTP interface has been implemented |
