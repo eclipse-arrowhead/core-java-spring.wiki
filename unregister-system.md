@@ -9,6 +9,7 @@ Registers the services provided by a system.
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
 * [SD v4.4.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.4.0/unregister-system_sd.pdf)
+* [SD v4.5.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.5.0/unregister-system_sd.pdf)
 * [SD v4.6.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.6.0/unregister-system_sd.pdf)
 
 _Related `application.properties` configurations:_
@@ -23,6 +24,7 @@ _Related `application.properties` configurations:_
 * IDD v4.2.x RELEASE (not available)
 * IDD v4.3.x RELEASE (not available)
 * [IDD v4.4.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.4.0/unregister-system_idd.pdf)
+* [IDD v4.5.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.5.0/unregister-system_idd.pdf)
 * [IDD v4.6.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/serviceregistry/docs/v4.6.0/unregister-system_idd.pdf)
 
 ## Service Changelog
