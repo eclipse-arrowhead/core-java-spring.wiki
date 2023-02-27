@@ -1,3 +1,5 @@
+_Implemented by [AITIA International Inc.](https://www.aitia.ai/)_
+
 Authorization is a mandatory core system of Eclipse Arrowhead LC and is responsible for authorization and session control within and between Local Cloud(s).
 
 ## Specifications
