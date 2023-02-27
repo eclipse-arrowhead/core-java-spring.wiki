@@ -3,7 +3,7 @@
 | service | scope | published |
 | ----- | ----------- | ------ |
 | [echo](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orhestrator-echo) | Application + Core Systems | no |
-| orchestration-service | Application + Core Systems | yes |
+| [orchestration-service](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration-service) | Application + Core Systems | yes |
 | orchestration-service-by-proxy | Workflow Choreographer Core System | yes |
 | orchestration-service-by-id | Application + Core Systems | yes |
 | orchestration-create-flexible-store-rules | Plant Description Engine Core System | yes |
