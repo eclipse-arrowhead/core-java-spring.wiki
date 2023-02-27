@@ -22,8 +22,8 @@
 | [query-multi](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-multi) | Service Registry | HTTP/TLS/JSON |
 | [query-by-system-id](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-by-system-id) | Service Registry | HTTP/TLS/JSON |
 | [query-by-system](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-by-system) | Service Registry | HTTP/TLS/JSON |
-| token-generation | Authorization | HTTP/TLS/JSON |
-| authorization-control-intra | Authorization | HTTP/TLS/JSON |
+| [token-generation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/token%E2%80%90generation) | Authorization | HTTP/TLS/JSON |
+| [authorization-control-intra](https://github.com/eclipse-arrowhead/core-java-spring/wiki/authorization%E2%80%90control%E2%80%90intra) | Authorization | HTTP/TLS/JSON |
 | global-service-discovery | Gatekeeper | HTTP/TLS/JSON |
 | inter-cloud-negotiations | Gatekeeper | HTTP/TLS/JSON |
 | gatekeeper-get-cloud | Gatekeeper | HTTP/TLS/JSON |
