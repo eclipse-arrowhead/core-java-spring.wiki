@@ -16,6 +16,7 @@
 * [Compile Code](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Code)
 * [Debian Installer](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Debian-Installer)
 * [Docker](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Docker)
+* [Installer Tool](https://www.aitia.ai/products/arrowhead-tools/)
 
 **How to contribute?**
 
