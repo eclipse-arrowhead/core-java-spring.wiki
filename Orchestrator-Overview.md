@@ -1,3 +1,5 @@
+_Implemented by [AITIA International Inc.](https://www.aitia.ai/)_
+
 Orchestration is a mandatory core system of Eclipse Arrowhead LC and is responsible for finding and pairing service consumers and providers.
 
 ## Specifications
