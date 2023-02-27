@@ -1,6 +1,6 @@
 ### Method A
 
-Use the [Certificate Generator Tool](https://www.aitia.ai/products/arrowhead-tools/) from AITIA International Inc.
+Use the [Certificate Generator Tool](https://www.aitia.ai/products/arrowhead-tools/) from **AITIA International Inc.**
 
 ### Method B
 
