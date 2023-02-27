@@ -8,7 +8,7 @@
 | authorization-control-subscription | Core Systems | yes |
 | [token-generation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/token%E2%80%90generation) | Core Systems | yes |
 | token-generation-multi-service | Core Systems | yes |
-| auth-public-key | Application + Core Systems | yes |
+| [auth-public-key](https://github.com/eclipse-arrowhead/core-java-spring/wiki/auth%E2%80%90public%E2%80%90key) | Application + Core Systems | yes |
 
 ## Services consumed
 
