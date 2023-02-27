@@ -1,1 +1,33 @@
-todo
+## Services produced
+
+| service | scope | published |
+| ----- | ----------- | ------ |
+| echo | Application + Core Systems | no |
+| orchestration-service | Application + Core Systems | yes |
+| orchestration-service-by-proxy | Workflow Choreographer Core System | yes |
+| orchestration-service-by-id | Application + Core Systems | yes |
+| orchestration-create-flexible-store-rules | Plant Description Engine Core System | yes |
+| orchestration-remove-flexible-store-rule | Plant Description Engine Core System | yes |
+| orchestration-clean-flexible-store | Plant Description Engine Core System | yes |
+| orchestration-qos-enabled | Gatekeeper Core System | yes |
+| orchestration-qos-reservations | Gatekeeper Core System | yes |
+| orchestration-qos-temporary-lock | Gatekeeper Core System | yes |
+| orchestration-qos-confirm-reservation | Gatekeeper Core System | yes |
+
+## Services consumed
+
+| service | system | interface|
+| ----- | ----------- | ------ |
+| query | Service Registry | HTTP/TLS/JSON |
+| query-multi | Service Registry | HTTP/TLS/JSON |
+| query-by-system-id | Service Registry | HTTP/TLS/JSON |
+| query-by-system | Service Registry | HTTP/TLS/JSON |
+| token-generation | Authorization | HTTP/TLS/JSON |
+| authorization-control-intra | Authorization | HTTP/TLS/JSON |
+| global-service-discovery | Gatekeeper | HTTP/TLS/JSON |
+| inter-cloud-negotiations | Gatekeeper | HTTP/TLS/JSON |
+| gatekeeper-get-cloud | Gatekeeper | HTTP/TLS/JSON |
+| qos-monitor-intra-ping-measurement | QoS Monitor | HTTP/TLS/JSON |
+| qos-monitor-intra-ping-median-measurement | QoS Monitor | HTTP/TLS/JSON |
+| qos-monitor-inter-direct-ping-measurement | QoS Monitor | HTTP/TLS/JSON |
+| qos-monitor-inter-relay-echo-measurement | QoS Monitor | HTTP/TLS/JSON |
