@@ -12,7 +12,7 @@ Provides runtime (late) binding between application systems.
 * SD v4.5.x RELEASE (not available)
 * [SD v4.6.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/orchestrator/docs/v4.6.0/orchestration-service_sd.pdf)
 
-_Related `application.properties` configurations:_
+_Related `application.properties` [configurations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Configuration):_
 * use_flexible_store
 * use_strict_service_defivintion_verifier
 * gatekeeper_is_present
