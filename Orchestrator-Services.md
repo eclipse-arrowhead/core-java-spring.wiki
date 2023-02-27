@@ -6,7 +6,7 @@
 | [orchestration-service](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90service) | Application + Core Systems | yes |
 | [orchestration-service-by-proxy](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90service%E2%80%90by%E2%80%90proxy) | Workflow Choreographer Core System | yes |
 | [orchestration-service-by-id](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90service%E2%80%90by%E2%80%90id) | Application + Core Systems | yes |
-| orchestration-create-flexible-store-rules | Plant Description Engine Core System | yes |
+| [orchestration-create-flexible-store-rules](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90create%E2%80%90flexible%E2%80%90store%E2%80%90rules) | Plant Description Engine Core System | yes |
 | orchestration-remove-flexible-store-rule | Plant Description Engine Core System | yes |
 | orchestration-clean-flexible-store | Plant Description Engine Core System | yes |
 | orchestration-qos-enabled | Gatekeeper Core System | yes |
