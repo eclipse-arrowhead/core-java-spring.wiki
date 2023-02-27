@@ -1,1 +1,17 @@
-todo
+## Services produced
+
+| service | scope | published |
+| ----- | ----------- | ------ |
+| echo | Application + Core Systems | no |
+| authorization-control-intra | Core Systems | yes |
+| authorization-control-inter | Core Systems | yes |
+| authorization-control-subscription | Core Systems | yes |
+| token-generation | Core Systems | yes |
+| token-generation-multi-service | Core Systems | yes |
+| auth-public-key | Application + Core Systems | yes |
+
+## Services consumed
+
+| service | system | interface|
+| ----- | ----------- | ------ |
+| - | - | - |
