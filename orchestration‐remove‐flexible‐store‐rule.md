@@ -4,7 +4,7 @@
 **`orchestration-remove-flexible-store-rule`**
 
 ### Service Description
-Enables systems to add flexible matching rules to the Orchestrator Core System.
+Enables systems to remove flexible matching rules from the Orchestrator Core System.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
@@ -14,8 +14,6 @@ Enables systems to add flexible matching rules to the Orchestrator Core System.
 
 _Related `application.properties` [configurations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Configuration):_
 * use_flexible_store
-* use_strict_service_definition_verifier
-* use_strict_intf_name_verifier
 
 ## Interface Design Description
 
