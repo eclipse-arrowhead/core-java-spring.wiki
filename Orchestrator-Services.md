@@ -10,7 +10,7 @@
 | [orchestration-remove-flexible-store-rule](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90remove%E2%80%90flexible%E2%80%90store%E2%80%90rule) | Plant Description Engine Core System | yes |
 | [orchestration-clean-flexible-store](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90clean%E2%80%90flexible%E2%80%90store) | Plant Description Engine Core System | yes |
 | [orchestration-qos-enabled](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90enabled) | Gatekeeper Core System | yes |
-| orchestration-qos-reservations | Gatekeeper Core System | yes |
+| [orchestration-qos-reservations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90reservations) | Gatekeeper Core System | yes |
 | orchestration-qos-temporary-lock | Gatekeeper Core System | yes |
 | orchestration-qos-confirm-reservation | Gatekeeper Core System | yes |
 
