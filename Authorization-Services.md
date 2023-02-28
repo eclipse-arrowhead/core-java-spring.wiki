@@ -14,4 +14,4 @@
 
 | service | system | interface|
 | ----- | ----------- | ------ |
-| - | - | - |
+| event-publish-auth-update | Event Handler | HTTP/TLS/JSON |
