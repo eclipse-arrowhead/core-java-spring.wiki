@@ -51,6 +51,12 @@
 * [Event Handler - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
 * [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
 
+**Gatekeeper**
+* [Gatekeeper - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#system-design-overview)
+* [Gatekeeper - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#endpoints)
+* [Gatekeeper - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Management)
+* [Gatekeeper - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Configuration)
+
 ## HINTS
 
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
