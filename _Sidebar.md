@@ -111,4 +111,4 @@
 **Time Manager**
 * [Time Manager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#system-design-overview)
 * [Time Manager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#endpoints)
-* [Time Manager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Time -Manager-Configuration)
+* [Time Manager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Time-Manager-Configuration)
