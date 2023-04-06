@@ -85,3 +85,9 @@
 * [Certificate Authority - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/certificate-authority/docs/ReadMe.md#endpoints)
 * [Certificate Authority - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Management)
 * [Certificate Authority - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Configuration)
+
+**System Registry**
+* [System Registry - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/systemregistry/docs/ReadMe.md#system-design-overview)
+* [System Registry - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/systemregistry/docs/ReadMe.md#endpoints)
+* [System Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/System-Registry-Management)
+* [System Registry - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/System-Registry-Configuration)
