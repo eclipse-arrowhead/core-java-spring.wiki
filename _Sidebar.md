@@ -50,12 +50,6 @@
 
 ## SUPPORTING CORE SYSTEMS
 
-**Event Handler**
-* [Event Handler - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/eventhandler/docs/ReadMe.md#system-design-overview)
-* [Event Handler - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/eventhandler/docs/ReadMe.md#endpoints)
-* [Event Handler - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
-* [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
-
 **Gatekeeper**
 * [Gatekeeper - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#system-design-overview)
 * [Gatekeeper - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#endpoints)
@@ -67,3 +61,15 @@
 * [Gateway- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gateway/docs/ReadMe.md#endpoints)
 * [Gateway- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Management)
 * [Gateway- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Configuration)
+
+**Event Handler**
+* [Event Handler - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/eventhandler/docs/ReadMe.md#system-design-overview)
+* [Event Handler - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/eventhandler/docs/ReadMe.md#endpoints)
+* [Event Handler - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Management)
+* [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
+
+**Choreographer**
+* [Choreographer- Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#system-design-overview)
+* [Choreographer- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#endpoints)
+* [Choreographer- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Management)
+* [Choreographer- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Configuration)
