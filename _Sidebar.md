@@ -23,6 +23,11 @@
 * [Eclipse Contributor Agreement](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Eclipse-Contributor-Agreement)
 * [Create Contributions](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Create-Contributions)
 
+## HINTS
+
+* [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+* [Compile Only One Module](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
+
 ## MANDATORY CORE SYSTEMS
 
 **Service Registry**
@@ -57,7 +62,8 @@
 * [Gatekeeper - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Management)
 * [Gatekeeper - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Configuration)
 
-## HINTS
-
-* [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
-* [Compile Only One Module](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
+**Gateway**
+* [Gateway- Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gateway/docs/ReadMe.md#system-design-overview)
+* [Gateway- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gateway/docs/ReadMe.md#endpoints)
+* [Gateway- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Management)
+* [Gateway- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Configuration)
