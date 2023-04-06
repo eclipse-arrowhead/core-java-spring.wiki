@@ -104,7 +104,7 @@
 * [Onboarding - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Onboarding-Configuration)
 
 **Datamanager**
-* [Datamanager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/docs/ReadMe.md#system-design-overview)
-* [Datamanager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/docs/ReadMe.md#system-design-overview)
+* [Datamanager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#system-design-overview)
+* [Datamanager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#system-design-overview)
 * [Datamanager - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Datamanager-Management)
 * [Datamanager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Datamanager-Configuration)
