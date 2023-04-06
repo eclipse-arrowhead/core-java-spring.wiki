@@ -123,4 +123,4 @@
 * [HawkBit Configuration Manager - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/HawkBit-Configuration-Manager-Overview)
 
 **Device Hub**
-*[Device Hub - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Hub-Overview)
+* [Device Hub - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Hub-Overview)
