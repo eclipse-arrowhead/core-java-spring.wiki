@@ -118,3 +118,9 @@
 * [Plant Description Engine - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/plantdescriptionengine/docs/ReadMe.md#services)
 * [Plant Description Engine - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Plant-Description-Engine-Management)
 * [Plant Description Engine - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Plant-Description-Engine-Configuration)
+
+**HawkBit Configuration Manager**
+* [HawkBit Configuration Manager - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/HawkBit-Configuration-Manager-Overview)
+
+**Device Hub**
+*[Device Hub - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Hub-Overview)
