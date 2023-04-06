@@ -69,7 +69,13 @@
 * [Event Handler - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Event-Handler-Configuration)
 
 **Choreographer**
-* [Choreographer- Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#system-design-overview)
-* [Choreographer- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#endpoints)
-* [Choreographer- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Management)
-* [Choreographer- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Configuration)
+* [Choreographer - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#system-design-overview)
+* [Choreographer - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/choreographer/docs/ReadMe.md#endpoints)
+* [Choreographer - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Management)
+* [Choreographer - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Choreographer-Configuration)
+
+**Quality of Service Monitor**
+* [QoS Monitor - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/qos-monitor/documentation/QualityOfServiceMonitor-SysDD.md)
+* [QoS Monitor - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/qos-monitor/documentation/QualityOfServiceMonitor-SysDD.md)
+* [QoS Monitor- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/QoS-Monitor-Management)
+* [QoS Monitor- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/QoS-Monitor-Configuration)
