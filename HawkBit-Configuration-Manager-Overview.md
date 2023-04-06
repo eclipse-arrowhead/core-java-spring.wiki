@@ -1,2 +1,2 @@
 The HawkBit configuration manager is responsible for managing software rollouts and configuration updates to the actual hardware devices.
-This implementation is based on [Eclipse HawkBit](https://www.eclipse.org/hawkbit/) and is explained in more detail [here](/hawkbit-configuration-manager/README.md).
+This implementation is based on [Eclipse HawkBit](https://www.eclipse.org/hawkbit/) and is explained in more detail [here](https://github.com/eclipse-arrowhead/core-java-spring/tree/master/hawkbit-configuration-manager#readme).
