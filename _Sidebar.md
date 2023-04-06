@@ -112,3 +112,8 @@
 * [Time Manager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#system-design-overview)
 * [Time Manager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#endpoints)
 * [Time Manager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Time-Manager-Configuration)
+
+**Plant Description Engine**
+* [Plant Description Engine - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/plantdescriptionengine/docs/ReadMe.md#system-design-overview)
+* [Plant Description Engine - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/plantdescriptionengine/docs/ReadMe.md#endpoints)
+* [Plant Description Engine - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Plant-Description-Engine-Configuration)
