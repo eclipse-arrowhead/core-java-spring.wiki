@@ -103,7 +103,12 @@
 * [Onboarding - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/onboarding/docs/ReadMe.md#endpoints)
 * [Onboarding - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Onboarding-Configuration)
 
-**Datamanager**
-* [Datamanager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#system-design-overview)
-* [Datamanager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#endpoints)
-* [Datamanager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Datamanager-Configuration)
+**Data Manager**
+* [Data Manager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#system-design-overview)
+* [Data Manager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/datamanager/documentation/ReadMe.md#endpoints)
+* [Data Manager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Data-Manager-Configuration)
+
+**Time Manager**
+* [Time Manager - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#system-design-overview)
+* [Time Manager - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/timemanager/documentation/ReadMe.md#endpoints)
+* [Time Manager - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Time -Manager-Configuration)
