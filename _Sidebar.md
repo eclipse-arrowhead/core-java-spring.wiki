@@ -81,7 +81,7 @@
 * [QoS Monitor- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/QoS-Monitor-Configuration)
 
 **Certificate Authority**
-* [Certificate Authority- Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/certificate-authority/docs/ReadMe.md#system-design-overview)
-* [Certificate Authority- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/certificate-authority/docs/ReadMe.md#endpoints)
-* [Certificate Authority- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Management)
-* [Certificate Authority- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Configuration)
+* [Certificate Authority - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/certificate-authority/docs/ReadMe.md#system-design-overview)
+* [Certificate Authority - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/certificate-authority/docs/ReadMe.md#endpoints)
+* [Certificate Authority - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Management)
+* [Certificate Authority - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Authority-Configuration)
