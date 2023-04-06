@@ -95,5 +95,5 @@
 **Device Registry**
 * [Device Registry - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/deviceregistry/docs/ReadMe.md#system-design-overview)
 * [Device Registry - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/deviceregistry/docs/ReadMe.md#endpoints)
-* [Device Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device -Registry-Management)
-* [Device Registry - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device -Registry-Configuration)
+* [Device Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Registry-Management)
+* [Device Registry - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Registry-Configuration)
