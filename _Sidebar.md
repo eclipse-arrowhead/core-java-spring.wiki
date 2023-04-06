@@ -76,6 +76,6 @@
 
 **Quality of Service Monitor**
 * [QoS Monitor - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/qos-monitor/documentation/QualityOfServiceMonitor-SysDD.md)
-* [QoS Monitor - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/qos-monitor/documentation/QualityOfServiceMonitor-SysDD.md)
+* [QoS Monitor - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/qos-monitor/documentation/QualityOfServiceMonitor-IDD.md)
 * [QoS Monitor- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/QoS-Monitor-Management)
 * [QoS Monitor- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/QoS-Monitor-Configuration)
