@@ -101,5 +101,4 @@
 **Onboarding**
 * [Onboarding - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/onboarding/docs/ReadMe.md#system-design-overview)
 * [Onboarding - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/onboarding/docs/ReadMe.md#endpoints)
-* [Onboarding - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Onboarding-Management)
 * [Onboarding - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Onboarding-Configuration)
