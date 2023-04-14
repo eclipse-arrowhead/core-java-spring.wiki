@@ -25,8 +25,8 @@
 
 ## HINTS
 
-* [MySQL Connections](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+* [MySQL Connections](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
 * [Compile Only One Module](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
 
 ## MANDATORY CORE SYSTEMS
