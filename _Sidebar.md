@@ -25,6 +25,7 @@
 
 ## HINTS
 
+* [MySQL Connections](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
 * [Compile Only One Module](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Compile-Only-One-Module)
 
