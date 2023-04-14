@@ -1,3 +1,3 @@
-If your Cores Systems gets a [Too many connections](https://dev.mysql.com/doc/refman/8.0/en/too-many-connections.html) error when try to connect to the mysqld server at start up, this means that all available connections are in use by other clients.
+If your Core Systems gets a [Too many connections](https://dev.mysql.com/doc/refman/8.0/en/too-many-connections.html) error when try to connect to the mysqld server at start up, this means that all available connections are in use by other clients.
 
 The number of connections permitted is controlled by the `max_connections` system variable. Its default value may vary from version to version. If you need to support more connections, you should set a larger value for this variable. See [MySQL Reference](https://dev.mysql.com/doc/refman/8.0/en/connection-interfaces.html#connection-interfaces-volume-management).
