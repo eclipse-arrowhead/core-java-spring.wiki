@@ -52,8 +52,8 @@
 ## SUPPORTING CORE SYSTEMS
 
 **Gatekeeper**
-* [Gatekeeper - Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#system-design-overview)
-* [Gatekeeper - Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/ReadMe.md#endpoints)
+* [Gatekeeper - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Overview)
+* [Gatekeeper - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Services)
 * [Gatekeeper - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Management)
 * [Gatekeeper - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Configuration)
 
