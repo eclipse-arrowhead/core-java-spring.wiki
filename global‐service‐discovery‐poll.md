@@ -18,7 +18,7 @@ _Related `application.properties` [configurations](https://github.com/eclipse-ar
 
 ## Interface Design Description
 
-#### HTTP/TLS/JSON
+#### AMQP/TLS/JSON
 * IDD v4.2.x RELEASE (not available)
 * IDD v4.3.x RELEASE (not available)
 * IDD v4.4.x RELEASE (not available)
