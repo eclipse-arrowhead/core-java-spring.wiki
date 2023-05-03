@@ -58,8 +58,8 @@
 * [Gatekeeper - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Configuration)
 
 **Gateway**
-* [Gateway- Overview](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gateway/docs/ReadMe.md#system-design-overview)
-* [Gateway- Services](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gateway/docs/ReadMe.md#endpoints)
+* [Gateway- Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Overview)
+* [Gateway- Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Services)
 * [Gateway- Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Management)
 * [Gateway- Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gateway-Configuration)
 
