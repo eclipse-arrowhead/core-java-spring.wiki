@@ -9,7 +9,7 @@ Enables the QoS Monitor Core System to initiate a relay communication test betwe
 * SD v4.3.x RELEASE (not available)
 * SD v4.4.x RELEASE (not available)
 * SD v4.5.x RELEASE (not available)
-* [SD v4.6.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/v4.6.0/gatekeeper-relay-test_sd.pdf)
+* [SD v4.6.x RELEASE](https://github.com/arrowhead-f/core-java-spring/blob/aitia-docs/gatekeeper/docs/v4.6.0/gatekeeper-realy-test_sd.pdf)
 
 _Related `application.properties` [configurations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Gatekeeper-Configuration):_
 * timeout
