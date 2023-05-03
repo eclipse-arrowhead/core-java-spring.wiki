@@ -22,4 +22,7 @@
 
 | service | system | interface|
 | ----- | ----------- | ------ |
-| query | Service Registry | HTTP/TLS/JSON |
+| [query](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query) | Service Registry | HTTP/TLS/JSON |
+| [query-multi](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-multi) | Service Registry | HTTP/TLS/JSON |
+| [query-all](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-all) | Service Registry | HTTP/TLS/JSON |
+| [authorization-control-inter](https://github.com/eclipse-arrowhead/core-java-spring/wiki/authorization%E2%80%90control%E2%80%90inter) | Authorization | HTTP/TLS/JSON |
