@@ -26,3 +26,8 @@
 | [query-multi](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-multi) | Service Registry | HTTP/TLS/JSON |
 | [query-all](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query-all) | Service Registry | HTTP/TLS/JSON |
 | [authorization-control-inter](https://github.com/eclipse-arrowhead/core-java-spring/wiki/authorization%E2%80%90control%E2%80%90inter) | Authorization | HTTP/TLS/JSON |
+| [orchestration-service](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90service) | Orchestrator | HTTP/TLS/JSON |
+| [orchestration-qos-enabled](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90enabled) | Orchestrator | HTTP/TLS/JSON |
+| [orchestration-qos-reservations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90reservations) | Orchestrator | HTTP/TLS/JSON |
+| [orchestration-qos-temporary-lock](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90temporary%E2%80%90lock) | Orchestrator | HTTP/TLS/JSON |
+| [orchestration-qos-confirm-reservation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90confirm%E2%80%90reservation) | Orchestrator | HTTP/TLS/JSON |
