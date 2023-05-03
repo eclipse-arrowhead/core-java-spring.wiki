@@ -31,3 +31,10 @@
 | [orchestration-qos-reservations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90reservations) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-temporary-lock](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90temporary%E2%80%90lock) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-confirm-reservation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90confirm%E2%80%90reservation) | Orchestrator | HTTP/TLS/JSON |
+| gw-public-key | Gateway | HTTP/TLS/JSON |
+| gw-connect-provider | Gateway | HTTP/TLS/JSON |
+| gw-connect-consumer| Gateway | HTTP/TLS/JSON |
+| qos-monitor-public-key| QoS-Monitor| HTTP/TLS/JSON |
+| qos-monitor-inter-relay-echo-measurement| QoS-Monitor| HTTP/TLS/JSON |
+| qos-monitor-join-relay-test| QoS-Monitor| HTTP/TLS/JSON |
+| qos-monitor-intra-ping-measurement| QoS-Monitor| HTTP/TLS/JSON |
