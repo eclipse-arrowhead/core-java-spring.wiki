@@ -4,7 +4,7 @@
 **`gw-public-key`**
 
 ### Service Description
-Provides the public key of the Authorization Core System
+Provides the public key of the Gateway Core System.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
