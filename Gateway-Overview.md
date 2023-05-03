@@ -1,6 +1,6 @@
 _Implemented by [AITIA International Inc.](https://www.aitia.ai/)_
 
-Gatewayis a supporting core system of Eclipse Arrowhead LC and is responsible for establishing a secure connection between a
+Gateway is a supporting core system of Eclipse Arrowhead LC and is responsible for establishing a secure connection between a
 consumer and a provider located in different clouds.
 
 ## Specifications
