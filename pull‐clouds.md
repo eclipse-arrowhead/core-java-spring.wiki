@@ -4,7 +4,7 @@
 **`pull-clouds`**
 
 ### Service Description
-Provides all the information for every registrated neighbor clouds.
+Provides information for every registrated neighbor clouds.
 
 * SD v4.2.x RELEASE (not available)
 * SD v4.3.x RELEASE (not available)
