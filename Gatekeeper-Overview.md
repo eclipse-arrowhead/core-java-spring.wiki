@@ -1,6 +1,6 @@
 _Implemented by [AITIA International Inc.](https://www.aitia.ai/)_
 
-Gatekeeper is a mandatory core system of Eclipse Arrowhead LC and is responsible for providing inter-cloud servicing capabilities.
+Gatekeeper is a supporting core system of Eclipse Arrowhead LC and is responsible for providing inter-cloud servicing capabilities.
 
 ## Specifications
 
