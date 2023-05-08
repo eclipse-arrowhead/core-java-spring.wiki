@@ -31,12 +31,12 @@
 | [orchestration-qos-reservations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90reservations) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-temporary-lock](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90temporary%E2%80%90lock) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-confirm-reservation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90confirm%E2%80%90reservation) | Orchestrator | HTTP/TLS/JSON |
-| global-service-discovery-poll | Gatekeeper | AMQP/TLS/JSON |
-| multi-global-service-discovery-poll | Gatekeeper | AMQP/TLS/JSON |
-| inter-cloud-proposal | Gatekeeper | AMQP/TLS/JSON |
-| system-address-list | Gatekeeper | AMQP/TLS/JSON |
-| access-type | Gatekeeper | AMQP/TLS/JSON |
-| join-relay-test | Gatekeeper | AMQP/TLS/JSON |
+| [global-service-discovery-poll](https://github.com/eclipse-arrowhead/core-java-spring/wiki/global%E2%80%90service%E2%80%90discovery%E2%80%90poll) | Gatekeeper | AMQP/TLS/JSON |
+| [multi-global-service-discovery-poll](https://github.com/eclipse-arrowhead/core-java-spring/wiki/multi%E2%80%90global%E2%80%90service%E2%80%90discovery%E2%80%90poll) | Gatekeeper | AMQP/TLS/JSON |
+| [inter-cloud-proposal](https://github.com/eclipse-arrowhead/core-java-spring/wiki/inter%E2%80%90cloud%E2%80%90proposal) | Gatekeeper | AMQP/TLS/JSON |
+| [system-address-list](https://github.com/eclipse-arrowhead/core-java-spring/wiki/system%E2%80%90addresses%E2%80%90list) | Gatekeeper | AMQP/TLS/JSON |
+| [access-type](https://github.com/eclipse-arrowhead/core-java-spring/wiki/access%E2%80%90type) | Gatekeeper | AMQP/TLS/JSON |
+| [join-relay-test](https://github.com/eclipse-arrowhead/core-java-spring/wiki/join%E2%80%90relay%E2%80%90test) | Gatekeeper | AMQP/TLS/JSON |
 | gw-public-key | Gateway | HTTP/TLS/JSON |
 | gw-connect-provider | Gateway | HTTP/TLS/JSON |
 | gw-connect-consumer| Gateway | HTTP/TLS/JSON |
