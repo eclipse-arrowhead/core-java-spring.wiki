@@ -31,6 +31,12 @@
 | [orchestration-qos-reservations](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90reservations) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-temporary-lock](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90temporary%E2%80%90lock) | Orchestrator | HTTP/TLS/JSON |
 | [orchestration-qos-confirm-reservation](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90qos%E2%80%90confirm%E2%80%90reservation) | Orchestrator | HTTP/TLS/JSON |
+| global-service-discovery-poll | Gatekeeper | AMQP/TLS/JSON |
+| multi-global-service-discovery-poll | Gatekeeper | AMQP/TLS/JSON |
+| inter-cloud-proposal | Gatekeeper | AMQP/TLS/JSON |
+| system-address-list | Gatekeeper | AMQP/TLS/JSON |
+| access-type | Gatekeeper | AMQP/TLS/JSON |
+| join-relay-test | Gatekeeper | AMQP/TLS/JSON |
 | gw-public-key | Gateway | HTTP/TLS/JSON |
 | gw-connect-provider | Gateway | HTTP/TLS/JSON |
 | gw-connect-consumer| Gateway | HTTP/TLS/JSON |
