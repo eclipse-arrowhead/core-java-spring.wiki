@@ -37,9 +37,9 @@
 | [system-address-list](https://github.com/eclipse-arrowhead/core-java-spring/wiki/system%E2%80%90addresses%E2%80%90list) | Gatekeeper | AMQP/TLS/JSON |
 | [access-type](https://github.com/eclipse-arrowhead/core-java-spring/wiki/access%E2%80%90type) | Gatekeeper | AMQP/TLS/JSON |
 | [join-relay-test](https://github.com/eclipse-arrowhead/core-java-spring/wiki/join%E2%80%90relay%E2%80%90test) | Gatekeeper | AMQP/TLS/JSON |
-| gw-public-key | Gateway | HTTP/TLS/JSON |
-| gw-connect-provider | Gateway | HTTP/TLS/JSON |
-| gw-connect-consumer| Gateway | HTTP/TLS/JSON |
+| [gw-public-key](https://github.com/eclipse-arrowhead/core-java-spring/wiki/gw%E2%80%90public%E2%80%90key) | Gateway | HTTP/TLS/JSON |
+| [gw-connect-provider](https://github.com/eclipse-arrowhead/core-java-spring/wiki/gw%E2%80%90connect%E2%80%90provider) | Gateway | HTTP/TLS/JSON |
+| [gw-connect-consumer](https://github.com/eclipse-arrowhead/core-java-spring/wiki/gw%E2%80%90connect%E2%80%90consumer)| Gateway | HTTP/TLS/JSON |
 | qos-monitor-public-key| QoS-Monitor| HTTP/TLS/JSON |
 | qos-monitor-inter-relay-echo-measurement| QoS-Monitor| HTTP/TLS/JSON |
 | qos-monitor-join-relay-test| QoS-Monitor| HTTP/TLS/JSON |
