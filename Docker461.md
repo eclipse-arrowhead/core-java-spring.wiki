@@ -14,10 +14,11 @@ _To customize the mysql-server installation you may edit the /docker/docker-arro
 
 Create a container (a database instance) from the database image with the command:
 
-`docker create -p <host-port>:3306 --name <your-container-name> ah-database`
+`docker create --name <your-container-name> -p <host-port>:3306 -v <your-volume-name>:/var/lib/mysql ah-database`
 
+_**--name:**_ Gives a human readable name to the container. For example: _arrowhead-database-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container.<br />
-_**--name:**_ Gives a human readable name to the container. For _example: arrowhead-database-mycloud1_.
+_**-v:**_ Defines a volume in order to keep the database data persistent. In our case docker will store the database files in the host machine typically under /var/lib/docker/volumes/<your-volume-name> folder in case of linux distributions. 
 
 This way you can create as much runnable database containers for as much different arrowhead cloud instances as it is necessary.
 
