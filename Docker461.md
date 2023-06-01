@@ -40,4 +40,13 @@ This way you can create as much runnable database containers for as much differe
 
 **Core System instance**
 
+At this stage the image contains the default core system configurations, wich should be owerwritten for a specific container instance:
+
+* Customize application.properties config file
+  bla bla bla
+* Provide custom certificates (for secure mode only)
+  bla bla bla
+
+Now you can create a container (a core system instance) from the core system image with the command:
+
 `docker run -d --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
