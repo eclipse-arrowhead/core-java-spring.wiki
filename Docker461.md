@@ -1,9 +1,12 @@
-## Build your own docker images
+## Build docker images
 **Database image**
 
 Go to the project root folder and execute:
 
-`docker build -t ah-database -f docker/Dockerfile-database .`
+`docker build -t <your-image-name> -f docker/Dockerfile-database .`
+
+_**-t:**_ Labels the image with a human readable name: For example: _arrowhead-database:4.6.1_.<br />
+_**-f:**_ Defines the path to the docker file what should be used for building the image.
 
 Once it is done you will have an arrowhead database installed on Ubuntu 20.04 docker image.
 
@@ -14,6 +17,9 @@ _To customize the mysql-server installation you may edit the /docker/docker-arro
 Go to the project root folder and execute:
 
 `docker build -t <your-image-name> -f docker/Dockerfile-<coresystem-name> .`
+
+_**-t:**_ Labels the image with a human readable name: For example: _arrowhead-serviceregistry:4.6.1_.<br />
+_**-f:**_ Defines the path to the docker file what should be used for building the image.
 
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.
 
