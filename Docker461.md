@@ -16,3 +16,7 @@ _To customize the mysql-server installation you may edit the /docker/docker-arro
 Create and run a container with the command:
 
 `docker run -d -p 3306:3306 ah-database`
+
+**Core System instance**
+
+`docker run -d --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
