@@ -8,6 +8,8 @@ Go to the project root folder and execute:
 
 Once it is done you will have an arrowhead database installed on Ubuntu 20.04 docker image.
 
+_To customize the mysql-server installation you may edit the /docker/docker-arrowhead-database file._
+
 ### Initiate docker containers from the images
 **Database instance**
 
