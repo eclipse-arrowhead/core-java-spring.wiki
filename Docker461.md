@@ -44,7 +44,7 @@ At this stage the image contains the default core system configurations, which s
 
 ### Customize application.properties config file
 
-  The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
+The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
 
 The following properties must be changed:
 
@@ -59,7 +59,11 @@ Here we have to specify the address where the host machine is available and the 
 
 ### Provide custom certificates (for secure mode only)
 
-  bla bla bla
+`server.ssl.key-store` and `server.ssl.trust-store`
+
+Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and _file:_ has to be used instead of _classpath_.<br />
+_server.ssl.key-store=file:\<certificate-folder\>/\<certificate-file\>_
+_server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
 
 ### Create the core system instance container
 
