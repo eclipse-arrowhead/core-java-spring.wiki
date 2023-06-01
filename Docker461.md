@@ -16,7 +16,7 @@ Create a container (a database instance) from the database image with the comman
 
 `docker create -p <host-port>:3306 --name <your-container-name> ah-database`
 
-_**-p:**_ Binds a host port to a container port in order to being accessable from outside of the container.<br />
+_**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container.<br />
 _**--name:**_ Gives a human readable name to the container. For _example: arrowhead-database-mycloud1_.
 
 This way you can create as much runnable database containers for as much different arrowhead cloud instances as it is necessary.
