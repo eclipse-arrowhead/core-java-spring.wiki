@@ -49,6 +49,7 @@ _**Customize application.properties config file**_
 The following properties must be changed:
 
 `spring.datasource.url`
+
 The default database address is localhost, which in case of docker containers is the container itself, but we have to use the database address as it was exposed earlier to host machine:
 _spring.datasource.url=jdbc:mysql://<host-machiine-address>:<host-machine.port>/arrowhead?serverTimezone=Europe/Budapest_
 
