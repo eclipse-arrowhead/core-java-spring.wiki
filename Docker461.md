@@ -22,6 +22,8 @@ _**-v:**_ Defines a volume in order to keep the database data persistent. In our
 
 This way you can create as much runnable database containers for as much different arrowhead cloud instances as it is necessary.
 
+> _**Hint:**_ Customize core systems mysql user passwords in a docker container
+
 **Core System instance**
 
 `docker run -d --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
