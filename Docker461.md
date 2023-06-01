@@ -51,12 +51,20 @@ The following properties must be changed:
 `spring.datasource.url`
 
 The default database address is localhost, which in case of docker containers is the container itself, but we have to use the database address as it was exposed earlier to host machine:
-_spring.datasource.url=jdbc:mysql://<host-machiine-address>:<host-machine.port>/arrowhead?serverTimezone=Europe/Budapest_
+_spring.datasource.url=jdbc:mysql://<host-machine-address>:<host-machine-port>/arrowhead?serverTimezone=Europe/Budapest_
+
+`domain.name` and `domain.port`
+Here we have to specify the address where the host machine is available and the port where the core system docker container will be exposed.
+
 
 _**Provide custom certificates (for secure mode only)**_
 
   bla bla bla
 
+_**Create the core system instance container**_
+
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker run -d --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
+`docker create -d --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
+
+This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
