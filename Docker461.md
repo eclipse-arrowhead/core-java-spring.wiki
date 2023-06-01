@@ -67,6 +67,7 @@ Now you can create a container (a core system instance) from the core system ima
 
 `docker create -p <host-port>:<container-port> --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
 
-_**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_. \<container-port\> must be the same as what was at _server.port_ <br />
+_**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
+_**--mount:**_ Binds the proper and editable config file to the container.
 
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
