@@ -46,7 +46,11 @@ _**Customize application.properties config file**_
 
   The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper config file to the core system instance.
 
-The following properties must be changed 
+The following properties must be changed:
+
+`spring.datasource.url`
+The default database address is localhost, which in case of docker containers is the container itself, but we have to use the database address as it was exposed earlier to host machine:
+_spring.datasource.url=jdbc:mysql://<host-machiine-address>:<host-machine.port>/arrowhead?serverTimezone=Europe/Budapest_
 
 _**Provide custom certificates (for secure mode only)**_
 
