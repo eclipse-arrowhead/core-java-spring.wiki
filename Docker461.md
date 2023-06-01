@@ -10,7 +10,7 @@ _**-f:**_ Defines the path to the docker file what should be used for building t
 
 Once it is done you will have an arrowhead database installed on Ubuntu 20.04 docker image.
 
-_To customize the mysql-server installation you may edit the /docker/docker-arrowhead-database file._
+_To customize the mysql-server installation you may edit the /docker/Dockerfile-database._
 
 ## Core System image
 
@@ -65,8 +65,9 @@ Here we have to specify the address where the host machine is available and the 
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create -p <host-port>:<container-port> --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
 
+_**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
 _**--mount:**_ Binds the proper and editable config file to the container.
 
