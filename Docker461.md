@@ -1,5 +1,5 @@
-## Build docker images
-**Database image**
+# Build docker images
+## Database image
 
 Go to the project root folder and execute:
 
@@ -12,7 +12,7 @@ Once it is done you will have an arrowhead database installed on Ubuntu 20.04 do
 
 _To customize the mysql-server installation you may edit the /docker/docker-arrowhead-database file._
 
-**Core System image**
+## Core System image
 
 Go to the project root folder and execute:
 
@@ -23,8 +23,8 @@ _**-f:**_ Defines the path to the docker file what should be used for building t
 
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.
 
-## Initiate docker containers from the images
-**Database instance**
+# Initiate docker containers from the images
+## Database instance
 
 Create a container (a database instance) from the database image with the command:
 
@@ -38,11 +38,11 @@ This way you can create as much runnable database containers for as much differe
 
 > _**Hint:**_ Customize core systems mysql user passwords in a docker container
 
-**Core System instance**
+## Core System instance
 
 At this stage the image contains the default core system configurations, which should be owerwritten for a specific container instance:
 
-_**Customize application.properties config file**_
+### Customize application.properties config file
 
   The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
 
@@ -57,11 +57,11 @@ _spring.datasource.url=jdbc:mysql://<host-machine-address>:<host-machine-port>/a
 Here we have to specify the address where the host machine is available and the port where the core system docker container will be exposed.
 
 
-_**Provide custom certificates (for secure mode only)**_
+### Provide custom certificates (for secure mode only)
 
   bla bla bla
 
-_**Create the core system instance container**_
+### Create the core system instance container
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
