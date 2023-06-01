@@ -40,11 +40,16 @@ This way you can create as much runnable database containers for as much differe
 
 **Core System instance**
 
-At this stage the image contains the default core system configurations, wich should be owerwritten for a specific container instance:
+At this stage the image contains the default core system configurations, which should be owerwritten for a specific container instance:
 
-* Customize application.properties config file
-  bla bla bla
-* Provide custom certificates (for secure mode only)
+_**Customize application.properties config file**_
+
+  The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper config file to the core system instance.
+
+The following properties must be changed 
+
+_**Provide custom certificates (for secure mode only)**_
+
   bla bla bla
 
 Now you can create a container (a core system instance) from the core system image with the command:
