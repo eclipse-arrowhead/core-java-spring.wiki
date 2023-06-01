@@ -28,7 +28,7 @@ Once it is done you will have the specified core system builded on Debian 11.1 d
 
 Create a container (a database instance) from the database image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:3306 -v <your-volume-name>:/var/lib/mysql ah-database`
+`docker create --name <your-container-name> -p <host-port>:3306 -v <your-volume-name>:/var/lib/mysql <your-image-name>`
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-database-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container.<br />
@@ -69,7 +69,7 @@ _server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly ah-<corsystem-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<your-absolute-path>/application.properties,target=/otp/arrowhead-<coresystem-name>/application.properties,readonly --mount type=bind,source=<your-absolute-path-to-cert-folder>,target=/otp/arrowhead-<coresystem-name>,readonly <your-image-name>` 
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
