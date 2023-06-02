@@ -36,6 +36,10 @@ _**-v:**_ Defines a volume in order to keep the database data persistent. In our
 
 This way you can create as much runnable database containers for as much different arrowhead cloud instances as it is necessary.
 
+To start the container use the following command:
+
+`docker start <your-container-name>`
+
 > _**Hint:**_ Customize core systems mysql user passwords in a docker container
 
 ## Core System instance
@@ -79,5 +83,12 @@ _**-p:**_ Binds a port on the host machine to a container port in order to being
 When the container is created you can copy your config files and cetificates into the container:
 
 `docker cp <path-to-appllication-properties-file> <container-name>:arrowhead-<core-system-name>`
+`docker cp <path-to-certificate-file> <container-name>:arrowhead-<core-system-name>`
+`docker cp <path-to-truststore-file> <container-name>:arrowhead-<core-system-name>`
+
 
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
+
+To start the container use the following command:
+
+`docker start <your-container-name>`
