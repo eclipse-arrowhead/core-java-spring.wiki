@@ -21,7 +21,8 @@ Go to the project root folder and execute:
 _**-t:**_ Labels the image with a human readable name: For example: _arrowhead-serviceregistry:4.6.1_.<br />
 _**-f:**_ Defines the path to the docker file what should be used for building the image. For example: _docker/Dockerfile-serviceregistry_
 
-Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.
+Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
+The `/opt/arrowhead-<core-system-name>` folder within the file system of the image holds the necessary arrowhead files.
 
 # Initiate docker containers from the images
 ## Database instance
