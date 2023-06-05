@@ -1,6 +1,6 @@
 build once db and fw / version <br />
 creat container for necesarry core systems + 1 db <br />
-configuration 1 time
+configuration 1 time <br />
 start/stop any time the containers
 
 # Build docker images
@@ -100,8 +100,7 @@ _server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_
 [Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview) <br /> 
 [Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
 
-**Example**
-Assuming 10.0.0.5 is the host machine IP address for every docker container
+**Example** (assuming 10.0.0.5 is the host machine IP address for every docker container)
 ```
 spring.datasource.url=jdbc:mysql://10.0.0.5:3306/arrowhead?serverTimezone=Europe/Budapest
 ...
