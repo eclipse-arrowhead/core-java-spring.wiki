@@ -1,3 +1,8 @@
+build once db and fw / version <br />
+creat container for necesarry core systems + 1 db <br />
+configuration 1 time
+start/stop any time the containers
+
 # Build docker images
 ## Database image
 
