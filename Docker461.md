@@ -67,7 +67,6 @@ docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-system .
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
 The `/opt/arrowhead folder within the file system of the image holds the necessary arrowhead files.
 
-<a name="create_containers" />
 # Instantiate docker containers from the images
 ## Database instance
 
