@@ -5,9 +5,11 @@ start/stop any time the containers
 
 # Docker images
 
-You can pull the existing image or build your own if you want to customize the environment according to your needs. 
+You will need two images: One for creating database container(s) and one for creating core system containers.
 
 ## Database image
+
+You can pull the existing image or build your own if you want to customize the environment according to your needs. 
 
 ### Pull
 
@@ -20,7 +22,7 @@ docker pull aitiaiiot/arrowhead-database:4.6.1
 
 ### Build
 
-Go to the project root folder and execute:
+If you not go with the pull option, then go to the project root folder and execute:
 
 `docker build -t <your-image-name> -f docker/Dockerfile-database .`
 
@@ -38,6 +40,8 @@ _To customize the mysql-server installation you may edit the /docker/Dockerfile-
 
 ## Core System image
 
+You can pull the existing image or build your own if you want to customize the environment according to your needs. 
+
 ### Pull
 
 `docker pull aitiaiiot/arrowhead-system:<version>`
@@ -48,7 +52,7 @@ docker pull aitiaiiot/arrowhead-system:4.6.1
 ```
 ### Build
 
-Go to the project root folder and execute:
+If you not go with the pull option, then go to the project root folder and execute:
 
 `docker build -t <your-image-name> -f docker/Dockerfile-<coresystem-name> .`
 
