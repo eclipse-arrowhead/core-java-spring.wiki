@@ -3,8 +3,22 @@ creat container for necesarry core systems + 1 db <br />
 configuration 1 time <br />
 start/stop any time the containers
 
-# Build docker images
+# Docker images
+
+You can pull the existing image or build your own if you want to customize the environment according to your needs. 
+
 ## Database image
+
+### Pull
+
+`docker pull aitiaiiot/arrowhead-database:<version>`
+
+**Example**
+```
+docker pull aitiaiiot/arrowhead-database:4.6.1
+```
+
+### Build
 
 Go to the project root folder and execute:
 
@@ -24,6 +38,16 @@ _To customize the mysql-server installation you may edit the /docker/Dockerfile-
 
 ## Core System image
 
+### Pull
+
+`docker pull aitiaiiot/arrowhead-system:<version>`
+
+**Example**
+```
+docker pull aitiaiiot/arrowhead-system:4.6.1
+```
+### Build
+
 Go to the project root folder and execute:
 
 `docker build -t <your-image-name> -f docker/Dockerfile-<coresystem-name> .`
@@ -39,7 +63,8 @@ docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-authorization
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
 The `/opt/arrowhead folder within the file system of the image holds the necessary arrowhead files.
 
-# Initiate docker containers from the images
+<a name="create_containers" />
+# Instantiate docker containers from the images
 ## Database instance
 
 Create a container (a database instance) from the database image with the command:
