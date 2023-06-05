@@ -28,7 +28,7 @@ _**-f:**_ Defines the path to the docker file what should be used for building t
 
 **Example:**
 ```
-docker build -t arrowhead-serviceregistry:4.6.1 -f docker/Dockerfile-serviceregistry.
+docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-authorization .
 ```
 
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
@@ -95,11 +95,26 @@ _server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_
 [Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview) <br /> 
 [Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
 
+**Example**
+Assuming 10.0.0.5 is the host machine IP address for every docker container
+```
+spring.datasource.url=jdbc:mysql://10.0.0.5:3306/arrowhead?serverTimezone=Europe/Budapest
+...
+domain.name=10.0.0.5
+domain.port=8445
+...
+sr_address=10.0.0.5
+sr_port=8443
+...
+server.ssl.key-store=file:certificates/authorization.p12
+server.ssl.trust-store=file:certificates/truststore.p12
+```
+
 ### Create the core system instance container
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt-arrowhead-<service-registry>/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt-arrowhead-<core-system-name>/<your-certificate-folder-name> <your-image-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt/arrowhead/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt/arrowhead/<your-certificate-folder-name> <your-image-name>` 
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
@@ -107,7 +122,7 @@ _**--mount**_: Attach a file or folder to a container when it is created. It all
 
 **Example:**
 ```
-docker create --name arrowhead-serviceregistry-mycloud1 -p 8443:8843 --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/certificates,target=/opt/arrowhead/certificates arrowhead-serviceregistry:4.6.1
+docker create --name arrowhead-authorization-mycloud1 -p 8443:8843 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates arrowhead-authorization:4.6.1
 ```
 
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
@@ -116,5 +131,5 @@ To start the container use the following command:
 
 **Example**
 ```
-docker start arrowhead-serviceregistry-mycloud1
+docker start arrowhead-authorization-mycloud1
 ```
