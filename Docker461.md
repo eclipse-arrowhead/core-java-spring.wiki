@@ -69,8 +69,11 @@ Every core system (except Service Registry itself) needs the address of Service 
 `server.ssl.key-store` and `server.ssl.trust-store`
 
 Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and _file:_ has to be used instead of _classpath_.<br />
-_server.ssl.key-store=file:\<certificate-folder\>/\<certificate-file\>_
+_server.ssl.key-store=file:\<certificate-folder\>/\<certificate-file\>_ <br />
 _server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
+
+[Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview)
+[Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
 
 ### Create the core system instance container
 
