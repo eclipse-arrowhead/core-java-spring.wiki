@@ -62,15 +62,15 @@ _spring.datasource.url=jdbc:mysql://\<database-host-machine-address\>:\<database
 Here we have to specify the address where the host machine is available and the port where the core system docker container will be exposed.
 
 `sr_address` and `sr_port`
-Every core system (except Service Registry itself) needs the address of Service Registry. Here we have to specify the address where the its host machine is available and the port where Service Registry docker container was exposed.
+Every core system (except Service Registry itself) needs the address of Service Registry. Here we have to specify the address where its host machine is available and the port where Service Registry docker container was exposed (Service Registry's _domain.port_ property).
 
 ### Provide custom certificates (for secure mode only)
 
 `server.ssl.key-store` and `server.ssl.trust-store`
 
 Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and _file:_ has to be used instead of _classpath_.<br />
-_server.ssl.key-store=file:\<certificate-folder\>/\<certificate-file\>_ <br />
-_server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
+_server.ssl.key-store=file:\<your-certificate-folder-name\>/\<certificate-file\>_ <br />
+_server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_
 
 [Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview) <br /> 
 [Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
@@ -84,6 +84,11 @@ Now you can create a container (a core system instance) from the core system ima
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
 _**--mount**_: Attach a file or folder to a container when it is created. It allows you to share files between the host machine and the container.
+
+Example:
+```
+docker create --name arrowhead-serviceregistry-mycloud1 -p 8443:8843 --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/certificates,target=/opt/arrowhead/certificates arrowhead-serviceregistry:4.6.1
+```
 
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
 
