@@ -8,6 +8,11 @@ Go to the project root folder and execute:
 _**-t:**_ Labels the image with a human readable name: For example: _arrowhead-database:4.6.1_.<br />
 _**-f:**_ Defines the path to the docker file what should be used for building the image.
 
+**Example:**
+```
+docker build -t arrowhead-database:4.6.1 -f docker/Dockerfile-database .
+```
+
 Once it is done you will have an arrowhead database installed on Ubuntu 20.04 docker image.
 
 _To customize the mysql-server installation you may edit the /docker/Dockerfile-database._
@@ -21,8 +26,13 @@ Go to the project root folder and execute:
 _**-t:**_ Labels the image with a human readable name: For example: _arrowhead-serviceregistry:4.6.1_.<br />
 _**-f:**_ Defines the path to the docker file what should be used for building the image. For example: _docker/Dockerfile-serviceregistry_
 
+**Example:**
+```
+docker build -t arrowhead-serviceregistry:4.6.1 -f docker/Dockerfile-serviceregistry.
+```
+
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
-The `/opt/arrowhead-<core-system-name>` folder within the file system of the image holds the necessary arrowhead files.
+The `/opt/arrowhead folder within the file system of the image holds the necessary arrowhead files.
 
 # Initiate docker containers from the images
 ## Database instance
@@ -35,11 +45,21 @@ _**--name:**_ Gives a human readable name to the container. For example: _arrowh
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container.<br />
 _**-v:**_ Defines a volume in order to keep the database data persistent. In our case docker will store the database files in the host machine typically under /var/lib/docker/volumes/<your-volume-name> folder in case of linux distributions. 
 
+**Example:**
+```
+docker create --name arrowhead-database-mycloud1 -p 3306:3306 -v arrowhead-database-mycloud1:/var/lib/mysql arrowhead-database:4.6.1
+```
+
 This way you can create as much runnable database containers for as much different arrowhead cloud instances as it is necessary.
 
 To start the container use the following command:
 
 `docker start <your-container-name>`
+
+**Example:**
+```
+docker start arrowhead-database-mycloud1
+```
 
 > _**Hint:**_ Customize core systems mysql user passwords in a docker container
 
@@ -85,7 +105,7 @@ _**--name:**_ Gives a human readable name to the container. For example: _arrowh
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
 _**--mount**_: Attach a file or folder to a container when it is created. It allows you to share files between the host machine and the container.
 
-Example:
+**Example:**
 ```
 docker create --name arrowhead-serviceregistry-mycloud1 -p 8443:8843 --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/serviceregistry/certificates,target=/opt/arrowhead/certificates arrowhead-serviceregistry:4.6.1
 ```
@@ -94,4 +114,7 @@ This way you can create as much runnable core system containers for as much diff
 
 To start the container use the following command:
 
-`docker start <your-container-name>`
+**Example**
+```
+docker start arrowhead-serviceregistry-mycloud1
+```
