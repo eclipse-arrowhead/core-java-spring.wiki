@@ -54,14 +54,14 @@ docker pull aitiaiiot/arrowhead-system:4.6.1
 
 If you not go with the pull option, then go to the project root folder and execute:
 
-`docker build -t <your-image-name> -f docker/Dockerfile-<coresystem-name> .`
+`docker build -t <your-image-name> -f docker/Dockerfile-system .`
 
 _**-t:**_ Labels the image with a human readable name: For example: _arrowhead-serviceregistry:4.6.1_.<br />
-_**-f:**_ Defines the path to the docker file what should be used for building the image. For example: _docker/Dockerfile-serviceregistry_
+_**-f:**_ Defines the path to the docker file what should be used for building the image.
 
 **Example:**
 ```
-docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-authorization .
+docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-system .
 ```
 
 Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
