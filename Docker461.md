@@ -61,7 +61,7 @@ _spring.datasource.url=jdbc:mysql://<host-machine-address>:<host-machine-port>/a
 `domain.name` and `domain.port`
 Here we have to specify the address where the host machine is available and the port where the core system docker container will be exposed.
 
-`sr_addres` and `sr_por`
+`sr_address` and `sr_port`
 Every core system (except Service Registry itself) needs the address of Service Registry. Here we have to specify the address where the its host machine is available and the port where Service Registry docker container was exposed.
 
 ### Provide custom certificates (for secure mode only)
