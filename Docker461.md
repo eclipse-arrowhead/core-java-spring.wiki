@@ -72,7 +72,7 @@ Certificate files also will be mounted to the docker container, therefore you ha
 _server.ssl.key-store=file:\<certificate-folder\>/\<certificate-file\>_ <br />
 _server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
 
-[Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview)
+[Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview) <br /> 
 [Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
 
 ### Create the core system instance container
