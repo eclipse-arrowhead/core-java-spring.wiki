@@ -49,7 +49,7 @@ At this stage the image contains the default core system configurations, which s
 
 ### Customize application.properties config file
 
-The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
+The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name. For example: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
 
 The following properties must be changed:
 
