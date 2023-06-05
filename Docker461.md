@@ -79,7 +79,7 @@ _server.ssl.trust-store=file:\<certificate-folder\>/truststore.p12_
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt-arrowhead-<service-registry>/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt-arrowhead-<service-registry>/<your-certificate-folder-name> <your-image-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt-arrowhead-<service-registry>/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt-arrowhead-<core-system-name>/<your-certificate-folder-name> <your-image-name>` 
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
