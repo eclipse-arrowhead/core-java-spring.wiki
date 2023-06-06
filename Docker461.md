@@ -126,10 +126,15 @@ Every core system (except Service Registry itself) needs the address of Service 
 
 Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and '_file:_' has to be used instead of '_classpath_'.<br />
 _server.ssl.key-store=file:\<your-certificate-folder-name\>/\<certificate-file\>_ <br />
-_server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_
+_server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_ <br />
+_server.ssl.key-alias=<alias-name-in-your-certificate>_
+
+> **Caveat:** If your certificate was created by the certificate generator tool by AITIA International Inc., then the certificate alias name equals to the certificate common name. Example: authorization.demo.aitia.arrowhead.eu
 
 [Learn more about the certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview) <br /> 
 [Create your own certificates.](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Creation)
+
+> **Caveat:** Make sure your certificates are containing the host machine's address as Subject Alternative Name (SAN) or alternatively you can disable the hostname verification mechanism by setting the `disable.hostname.verifier` property to true (less secure option).
 
 **Example** (assuming 10.0.0.5 is the host machine IP address for every docker container)
 ```
@@ -143,6 +148,7 @@ sr_port=8443
 ...
 server.ssl.key-store=file:certificates/authorization.p12
 server.ssl.trust-store=file:certificates/truststore.p12
+server.ssl.key-alias=authorization.demo.aitia.arrowhead.eu
 ```
 
 ### Create the core system instance container
