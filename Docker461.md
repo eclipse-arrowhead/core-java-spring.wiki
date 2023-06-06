@@ -61,7 +61,7 @@ _**-f:**_ Defines the path to the docker file what should be used for building t
 
 **Example:**
 ```
-docker build -t arrowhead-systems:4.6.1 -f docker/Dockerfile-system .
+docker build -t arrowhead-system:4.6.1 -f docker/Dockerfile-system .
 ```
 
 Once it is done you will have the core systems builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
@@ -157,7 +157,7 @@ _**-e**_: Set an environment variable. SYSTEM_NAME environment variable must be 
 
 **Example:**
 ```
-docker create --name arrowhead-authorization-mycloud1 -p 8445:8845 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates -e SYSTEM_NAME=authorization arrowhead-systems:4.6.1
+docker create --name arrowhead-authorization-mycloud1 -p 8445:8845 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates -e SYSTEM_NAME=authorization arrowhead-system:4.6.1
 ```
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
 
