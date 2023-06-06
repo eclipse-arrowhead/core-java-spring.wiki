@@ -58,6 +58,8 @@ Exposing root user to every host is a HUGE SECURITY RISK so we recommend revokin
 DROP USER 'root'@'%';
 ```
 
+>**Hint:** [MySQL connections configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
+
 ### 3. Install Java
 
 Ubuntu users (and others?):
