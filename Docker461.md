@@ -1,7 +1,8 @@
-build once db and fw / version <br />
-creat container for necesarry core systems + 1 db <br />
-configuration 1 time <br />
-start/stop any time the containers
+In order to establish an Arrowhead Local Cloud with docker you will need to:
+1) Pull or build one docker image for the database and one for the core systems. (one time)
+2) Configure properly the core systems. (one time)
+3) Create docker container from the images for the database and core systems. (one time)
+4) Start/stop the docker containers. (any time)
 
 # Docker images
 
