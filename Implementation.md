@@ -18,6 +18,22 @@ Why Maven? Because it is one of the most popular build tools in Java, designed t
 
 Why MySQL? Beacuse it was developed for speed, and maintains a reputation for being fast, even if this may come at the expense of some additional features. It is also known for its reliability, backed by a large community of programmers that have put the code through tough testing over the years. 
 
+## Hardware Requirements
+
+The hardware requirements **really depends on the expected workload**. Faster CPU / more cores / more RAM is likely to lead to improved performance.
+
+### Database
+
+**Minimum:** 1 CPU Core, 600 MB RAM, 1 GB Disk space <br />
+**Recommended:** 2 CPU Cores, 4 GB RAM, 2+ GB Disk space (depending on the expected amount of data to be stored)
+
+### Core system
+
+**Minimum (per system):** 1 CPU Core, 128 MB RAM, 100 MB Disk space <br />
+**Recommended (per system):** 4 CPU Cores, 2 GB RAM, 100 MB Disk space
+
+> _**Hint:**_ [customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
+
 ## Implemented Core Systems
 
 **Mandatory Core Systems**
