@@ -158,7 +158,7 @@ _**-e**_: Set an environment variable. SYSTEM_NAME environment variable must be 
 
 **Example:**
 ```
-docker create --name arrowhead-authorization-mycloud1 -p 8445:8845 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates -e SYSTEM_NAME=authorization arrowhead-system:4.6.1
+docker create --name arrowhead-authorization-mycloud1 -p 8445:8445 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates -e SYSTEM_NAME=authorization arrowhead-system:4.6.1
 ```
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
 
