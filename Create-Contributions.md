@@ -20,7 +20,7 @@ Make sure you have
    - Write unit tests
    - Run several test scenario
 5) **Make sure you are not using restricted third party library**
-   - After the project build has been finished, you will find a summary about the used libraries in the `\target\dash\summary` file. Look for your newly added libraries and make sure they are not restricted. 
+   - Bild the project with `mvn clean install -P license-check`. After the project build has been finished, you will find a summary about the used libraries in the `\target\dash\summary` file. Look for your newly added libraries and make sure they are not restricted. 
 6) **Synchronize the `development` branch in your fork and merge it into your contribution branch** 
 7) **Rise a Pull Request from your fork to the `development` branch of the original project repository.**
    - [Creating a pull request from a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
