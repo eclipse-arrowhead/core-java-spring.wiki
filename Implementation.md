@@ -20,7 +20,7 @@ Why MySQL? Beacuse it was developed for speed, and maintains a reputation for be
 
 ## Hardware Requirements
 
-The hardware requirements **really depends on the expected workload**. Faster CPU / more cores / more RAM is likely to lead to improved performance.
+The hardware requirements **really depend on the expected workload**. Faster CPU / more cores / more RAM is likely to lead to improved performance.
 
 ### Database
 
