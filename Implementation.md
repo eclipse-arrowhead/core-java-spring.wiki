@@ -34,6 +34,8 @@ The hardware requirements **really depends on the expected workload**. Faster CP
 
 > _**Hint:**_ [customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
 
+> _**Note:**_ Please take into consideration, that the above mentioned requirements are reflecting the native deployment. If you use any additional containerization (like Docker, Kubernetes, etc..) or any virtualization, then more resources will be needed for the same performance. 
+
 ## Implemented Core Systems
 
 **Mandatory Core Systems**
