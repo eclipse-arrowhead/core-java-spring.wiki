@@ -56,16 +56,16 @@ If you not go with the pull option, then go to the project root folder and execu
 
 `docker build -t <your-image-name> -f docker/Dockerfile-system .`
 
-_**-t:**_ Labels the image with a human readable name: For example: _arrowhead-serviceregistry:4.6.1_.<br />
+_**-t:**_ Labels the image with a human readable name: For example: _arrowhead-systems:4.6.1_.<br />
 _**-f:**_ Defines the path to the docker file what should be used for building the image.
 
 **Example:**
 ```
-docker build -t arrowhead-authorization:4.6.1 -f docker/Dockerfile-system .
+docker build -t arrowhead-systems:4.6.1 -f docker/Dockerfile-system .
 ```
 
-Once it is done you will have the specified core system builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
-The `/opt/arrowhead folder within the file system of the image holds the necessary arrowhead files.
+Once it is done you will have the core systems builded on Debian 11.1 docker image with open-jdk 11.0.12.<br />
+The `/opt/arrowhead folder within the file system of the image will contain the necessary arrowhead files for one specific core system after the docker container initialization. All other unnecesarry system files will be removed during the container initialization.
 
 # Instantiate docker containers from the images
 ## Database instance
@@ -102,7 +102,7 @@ At this stage the image contains the default core system configurations, which s
 
 ### Customize application.properties config file
 
-The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the necesarry files into a suitable folder in the host machine, but do not change the file name. For example: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
+The default application.properties files are located in the <core-system>/src/main/resources folder. Copy the property file into a suitable folder in the host machine, but do not change the file name. For example: _~/\<core-system-name\>/application.properties_. These files will be binded to the docker container in order to serve a proper and editable config file to the core system instance.
 
 The following properties must be changed:
 
@@ -112,16 +112,18 @@ The default database address is localhost, which in case of docker containers is
 _spring.datasource.url=jdbc:mysql://\<database-host-machine-address\>:\<database-host-machine-port\>/arrowhead?serverTimezone=Europe/Budapest_
 
 `domain.name` and `domain.port`
+
 Here we have to specify the address where the host machine is available and the port where the core system docker container will be exposed.
 
 `sr_address` and `sr_port`
+
 Every core system (except Service Registry itself) needs the address of Service Registry. Here we have to specify the address where its host machine is available and the port where Service Registry docker container was exposed (Service Registry's _domain.port_ property).
 
 ### Provide custom certificates (for secure mode only)
 
 `server.ssl.key-store` and `server.ssl.trust-store`
 
-Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and _file:_ has to be used instead of _classpath_.<br />
+Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and '_file:_' has to be used instead of '_classpath_'.<br />
 _server.ssl.key-store=file:\<your-certificate-folder-name\>/\<certificate-file\>_ <br />
 _server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_
 
@@ -146,17 +148,17 @@ server.ssl.trust-store=file:certificates/truststore.p12
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt/arrowhead/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt/arrowhead/<your-certificate-folder-name> <your-image-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt/arrowhead/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt/arrowhead/<your-certificate-folder-name> -e SYSTEM_NAME=<core-system-name> <your-image-name>` 
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
 _**--mount**_: Attach a file or folder to a container when it is created. It allows you to share files between the host machine and the container.
+_**-e**_: Set an environment variable. SYSTEM_NAME environment variable must be set in order to initialize the required core system. The provided system name has to match to one of the system folder name within the project root folder.
 
 **Example:**
 ```
-docker create --name arrowhead-authorization-mycloud1 -p 8445:8845 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates arrowhead-authorization:4.6.1
+docker create --name arrowhead-authorization-mycloud1 -p 8445:8845 --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/application.properties,target=/opt/arrowhead/application.properties --mount type=bind,source=/home/joe/arrowhead/mycloud1/authorization/certificates,target=/opt/arrowhead/certificates -e SYSTEM_NAME=authorization arrowhead-systems:4.6.1
 ```
-
 This way you can create as much runnable core system containers for as much different arrowhead cloud instances as it is necessary.
 
 To start the container use the following command:
