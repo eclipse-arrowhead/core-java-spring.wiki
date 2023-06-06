@@ -39,6 +39,8 @@ Once it is done you will have an arrowhead database installed on Ubuntu 20.04 do
 
 _To customize the mysql-server installation you may edit the /docker/Dockerfile-database._
 
+>**Hint:** [MySQL connections configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
+
 ## Core System image
 
 You can pull the existing image or build your own if you want to customize the environment according to your needs. 
