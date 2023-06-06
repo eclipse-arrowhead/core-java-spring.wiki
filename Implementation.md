@@ -33,7 +33,7 @@ The hardware requirements **really depends on the expected workload**. Faster CP
 
 ### Core system
 
-**Minimum (per system):** 1 CPU Core, 128 MB RAM + ~100 MB for the JVM, 100 MB Disk space <br />
+**Minimum (per system):** 1 CPU Core, 128 MB RAM + ~100 MB RAM for the JVM, 100 MB Disk space <br />
 **Recommended (per system):** 4 CPU Cores, 2 GB RAM, 100 MB Disk space
 
 > _**Hint:**_ [customize the memory usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
