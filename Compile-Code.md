@@ -6,6 +6,8 @@
 
 See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation#technology-stack).
 
+>**Hint:** [MySQL connections configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
+
 ### Compile the source code
 
 * Download or clone the source code.
