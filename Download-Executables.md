@@ -5,6 +5,8 @@
 
 See details [here](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Implementation#technology-stack).
 
+>**Hint:** [MySQL connections configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
+
 ### Download and prepare
 
 * Go to [releases](https://github.com/eclipse-arrowhead/core-java-spring/releases) and download the `release-{version}.zip` file.
