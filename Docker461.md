@@ -127,7 +127,7 @@ Every core system (except Service Registry itself) needs the address of Service 
 Certificate files also will be mounted to the docker container, therefore you have to place your certificates into a suitable folder in the host machine and '_file:_' has to be used instead of '_classpath_'.<br />
 _server.ssl.key-store=file:\<your-certificate-folder-name\>/\<certificate-file\>_ <br />
 _server.ssl.trust-store=file:\<your-certificate-folder-name\>/truststore.p12_ <br />
-_server.ssl.key-alias=<alias-name-in-your-certificate>_
+_server.ssl.key-alias=\<alias-name-in-your-certificate\>_
 
 > **Caveat:** If your certificate was created by the certificate generator tool by AITIA International Inc., then the certificate alias name equals to the certificate common name. Example: authorization.demo.aitia.arrowhead.eu
 
