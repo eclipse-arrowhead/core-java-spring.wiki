@@ -27,7 +27,7 @@ The hardware requirements **really depends on the expected workload**. Faster CP
 **Minimum:** 1 CPU Core, 600 MB RAM, 1 GB Disk space <br />
 **Recommended:** 2 CPU Cores, 4 GB RAM, 2+ GB Disk space (depending on the expected amount of data to be stored)
 
-### Java Virtual Machine (JVM)
+### Java Runtime Environment (JRE)
 
 **Disk space:** ~150 MB
 
