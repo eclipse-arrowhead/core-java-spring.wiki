@@ -157,11 +157,11 @@ server.ssl.key-alias=authorization.demo.aitia.arrowhead.eu
 
 Now you can create a container (a core system instance) from the core system image with the command:
 
-`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<path-to-your-application-properties-file>,target=/opt/arrowhead/application.properties --mount type=bind,source=<path-to-your-certificate-folder>,target=/opt/arrowhead/<your-certificate-folder-name> -e SYSTEM_NAME=<core-system-name> <your-image-name>` 
+`docker create --name <your-container-name> -p <host-port>:<container-port> --mount type=bind,source=<absolute-path-to-your-application-properties-file>,target=/opt/arrowhead/application.properties --mount type=bind,source=<absolute-path-to-your-certificate-folder>,target=/opt/arrowhead/<your-certificate-folder-name> -e SYSTEM_NAME=<core-system-name> <your-image-name>` 
 
 _**--name:**_ Gives a human readable name to the container. For example: _arrowhead-serviceregistry-mycloud1_. <br />
 _**-p:**_ Binds a port on the host machine to a container port in order to being accessable from outside of the container. \<host-port\> must be the same as what was set in the application.properties file at _domain.port_ and \<container-port\> must be the same as what was at _server.port_ <br />
-_**--mount**_: Attach a file or folder to a container when it is created. It allows you to share files between the host machine and the container.
+_**--mount**_: Attach a file or folder to a container when it is created. It allows you to share files between the host machine and the container. <br />
 _**-e**_: Set an environment variable. SYSTEM_NAME environment variable must be set in order to initialize the required core system. The provided system name has to match to one of the system folder name within the project root folder.
 
 **Example:**
