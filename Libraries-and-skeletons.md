@@ -1,7 +1,9 @@
-## Libraries
+## Known libraries
 
-* [Java - Spring](https://search.maven.org/search?q=a:arrowhead-application-library-java-spring) library from [AITIA International Inc.](https://www.aitia.ai/)
+* [Java - Spring](https://search.maven.org/search?q=a:arrowhead-application-library-java-spring) client library.
+* [Java - Kalix](https://search.maven.org/search?q=arkalix) client library.
+* [Phyton](https://github.com/arrowhead-f/client-library-python) client library.
 
-## Skeletons
+## Known skeletons
 
-* [Java - Spring](https://github.com/arrowhead-f/client-skeleton-java-spring) skeletons from [AITIA International Inc.](https://www.aitia.ai/)
+* [Java - Spring](https://github.com/arrowhead-f/client-skeleton-java-spring) client skeletons.
