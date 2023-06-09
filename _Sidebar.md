@@ -24,6 +24,10 @@
 * [Eclipse Contributor Agreement](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Eclipse-Contributor-Agreement)
 * [Create Contributions](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Create-Contributions)
 
+## APPLICATION SYSTEMS
+
+* [Demo projects](https://github.com/arrowhead-f/sos-examples-spring/tree/master)
+
 ## HINTS
 
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
