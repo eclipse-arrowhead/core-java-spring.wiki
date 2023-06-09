@@ -50,6 +50,10 @@
 * [Orchestrator - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Management)
 * [Orchestrator - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Configuration)
 
+## APPLICATION SYSTEMS
+* [Application system requirements](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements)
+* [Demo projects](https://github.com/arrowhead-f/sos-examples-spring/tree/master)
+
 ## SUPPORTING CORE SYSTEMS
 
 **Gatekeeper**
@@ -126,7 +130,3 @@
 
 **Device Hub**
 * [Device Hub - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Device-Hub-Overview)
-
-## APPLICATION SYSTEMS
-
-* [Demo projects](https://github.com/arrowhead-f/sos-examples-spring/tree/master)
