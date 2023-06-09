@@ -2,8 +2,8 @@
 
 >This document provides authoritative definitions for the most fundamental concepts of relevance to _Eclipse Arrowhead_, a framework designed to facilitate the effective creation of service-oriented automation systems. It is meant to serve as foundation for other documents with relevance to the framework, providing a precise vocabulary untied to any specific practices or technologies. It does not contain any architectural patterns or definitions, which means that it, by itself, is not a sufficient foundation for designing Arrowhead systems. While its definitions are presented as a model, the document does not endorse any particular modeling language.
 
-### Fundational Principles (ongoing)
-> This document describes the fundational principels for Eclispe Arrowhead.
+### Foundational Principles (ongoing)
+> This document describes the foundational principels for Eclispe Arrowhead.
 
 ### The Arrowhead Core Systems (ongoing)
 Generic System-of-Systems Description
