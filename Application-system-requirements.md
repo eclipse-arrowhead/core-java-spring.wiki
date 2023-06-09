@@ -3,7 +3,7 @@
 1) There are a few Arrowhead Core System Service what your application system should be able to consume.
 2) Your application must be identifiable in a proper way.
 
-## Core System Services
+## 1) Core System Services
 
 ### [Service Registry Core System](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Overview)
 
@@ -26,6 +26,6 @@ Finds a proper provider for your application's service request at runtime.
 [**auth-public-key**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/auth%E2%80%90public%E2%80%90key)<br />
 Provides the public key of the Authorization Core System. Use this when your service provider application requires token level security.
 
-## Identification
+## 2) Identification
 
 In case of **secured** Local Clouds your application must be authenticatable by providing it's [Arrowhead compliant X.509 Certificate](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview).
