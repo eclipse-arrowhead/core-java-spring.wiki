@@ -14,6 +14,16 @@ Register/Unregister your service and system information into the Local Cloud. Us
 Register/Unregister only your system information into the Local Cloud. Use this at your application start up if your application only will consume services.
 
 [**query**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/query)<br />
-You can look for other public core services by consuming this service. Use this for example to get the service details of **orchestration** service,
+Your application can look for other public core services by consuming this service. Use this for example to get the service details of **orchestration-service** at your application start-up.
+
+### [Orchestrator Core System](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Overview)
+
+[**orchestration-service**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/orchestration%E2%80%90service)<br />
+Finds a proper provider for your application's service request at runtime.
+
+### [Authorization Core System](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
+
+[**auth-public-key**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/auth%E2%80%90public%E2%80%90key)
+Provides the public key of the Authorization Core System. Use this when your service provider application requires token level security.
 
 ## Identification
