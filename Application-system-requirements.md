@@ -23,7 +23,9 @@ Finds a proper provider for your application's service request at runtime.
 
 ### [Authorization Core System](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
 
-[**auth-public-key**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/auth%E2%80%90public%E2%80%90key)
+[**auth-public-key**](https://github.com/eclipse-arrowhead/core-java-spring/wiki/auth%E2%80%90public%E2%80%90key)<br />
 Provides the public key of the Authorization Core System. Use this when your service provider application requires token level security.
 
 ## Identification
+
+In case of **secured** Local Clouds your application must be authenticatable by providing it's [Arrowhead compliant X.509 Certificate](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Certificate-Overview).
