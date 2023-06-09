@@ -38,17 +38,17 @@
 * [Service Registry - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Management)
 * [Service Registry - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Service-Registry-Configuration)
 
-**Authorization**
-* [Authorization - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
-* [Authorization - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Services)
-* [Authorization - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Management)
-* [Authorization - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Configuration)
-
 **Orchestrator**
 * [Orchestrator - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Overview)
 * [Orchestrator - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Services)
 * [Orchestrator - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Management)
 * [Orchestrator - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Orchestrator-Configuration)
+
+**Authorization**
+* [Authorization - Overview](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Overview)
+* [Authorization - Services](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Services)
+* [Authorization - Management](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Management)
+* [Authorization - Configuration](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Authorization-Configuration)
 
 ## APPLICATION SYSTEMS
 * [Application system requirements](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements)
