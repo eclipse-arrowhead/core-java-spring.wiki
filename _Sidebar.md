@@ -13,7 +13,7 @@
 
 **Quick start**
 
-* [Installer Tool](https://www.aitia.ai/products/arrowhead-tools/)
+* [Installer Tool](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Installer-tool)
 * [Docker](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Docker)
 * [Debian Installer](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Debian-Installer)
 * [Download Executables](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Download-Executables)
