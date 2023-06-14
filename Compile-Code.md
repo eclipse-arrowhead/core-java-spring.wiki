@@ -35,3 +35,6 @@ Go to the `scripts` folder and execute `start_core_systems.sh` or `start_core_sy
 
 ### Video tutorial
 See our [video tutorial](https://www.youtube.com/watch?v=52Up5iDJKx4).
+
+### What's next?
+Make your application [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
