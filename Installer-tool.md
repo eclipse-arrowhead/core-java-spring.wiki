@@ -5,3 +5,5 @@ Download the tools from [here](https://www.aitia.ai/products/arrowhead-tools/).
 ### Video tutorial
 See our [video tutorial](https://www.youtube.com/watch?v=e5zrY1aqgBQ&t=1916s).
 
+### What's next?
+Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
