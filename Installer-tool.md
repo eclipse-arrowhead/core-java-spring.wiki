@@ -1,4 +1,4 @@
-The Arrowhed Framework Installer from AITIA International Inc. is part of a management toolkit wich also contains an Arrowhead compliant certificate generator and a management tool.
+The **Arrowhead Framework Installer** is part of a toolkit developed by AITIA International Inc. wich also contains an Arrowhead compliant certificate generator and a management tool.
 
 Download the tools from [here](https://www.aitia.ai/products/arrowhead-tools/).
 
