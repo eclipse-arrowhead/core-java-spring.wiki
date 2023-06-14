@@ -176,3 +176,6 @@ To start the container use the following command:
 ```
 docker start arrowhead-authorization-mycloud1
 ```
+
+### What's next?
+Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
