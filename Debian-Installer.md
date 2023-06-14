@@ -271,4 +271,4 @@ show tables;
 remove everything arrowhead related. Please note the database tables and users will not deleted by the purge.
 
 ### What's next?
-Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
+Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements) or [run some demo](https://github.com/arrowhead-f/sos-examples-spring/tree/master).
