@@ -269,3 +269,6 @@ show tables;
 
 `apt purge` can be used to remove configuration files, log files, etc. Use `sudo apt purge arrowhead-\*` to
 remove everything arrowhead related. Please note the database tables and users will not deleted by the purge.
+
+### What's next?
+Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
