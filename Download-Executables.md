@@ -29,4 +29,4 @@ Go to `core-system/target` folder and execute `java -jar arrowhead-{core-system}
 Go to the `scripts` folder and execute `start_core_systems.sh` or `start_core_systems.bat` depending on your operating system.
 
 ### What's next?
-Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements).
+Make your application system [Arrowhead compliant](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements) or [run some demo](https://github.com/arrowhead-f/sos-examples-spring/tree/master).
