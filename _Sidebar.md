@@ -53,7 +53,7 @@
 ## APPLICATION SYSTEMS
 * [Application system requirements](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Application-system-requirements)
 * [Demo projects](https://github.com/arrowhead-f/sos-examples-spring/tree/master)
-* [Libraries & Skeletons](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Libraries-and-skeletons)
+* [Libraries, Skeletons & Adapters](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Libraries-and-skeletons)
 
 ## SUPPORTING CORE SYSTEMS
 
