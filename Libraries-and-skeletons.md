@@ -8,3 +8,4 @@
 ## Known skeletons
 
 * [Java - Spring](https://github.com/arrowhead-f/client-skeleton-java-spring) client skeletons.
+* [C++](https://github.com/arrowhead-f/client-cpp) client skeletons.
