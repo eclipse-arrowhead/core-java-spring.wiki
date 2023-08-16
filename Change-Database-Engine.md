@@ -60,4 +60,6 @@ spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 ```
 ### 3) Build the project
 
-Run the `mvn clean install -DskipTests` from the root folder of the project and find the new executable `.jar` files under the `<core-system>/target` folder.
+_Install [maven 3.5+](https://maven.apache.org/download.cgi) building tool if not yet done._
+
+Run the `mvn clean install -DskipTests` command from the root folder of the project and find the new executable `.jar` files under the `<core-system>/target` folder after the build process.
