@@ -58,3 +58,6 @@ spring.datasource.url=jdbc:postgresql://<address>:<port>/<database-name>
 spring.datasource.driver-class-name=org.postgresql.Driver
 spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 ```
+### 3) Build the project
+
+Run the `mvn clean install -DskipTests` from the root folder of the project and find the new executable `.jar` files under the `<core-system>/target` folder.
