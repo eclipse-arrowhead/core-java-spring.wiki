@@ -32,3 +32,23 @@ Change this dependency definition in the root [pom.xml](https://github.com/eclip
 	<scope>runtime</scope>
 </dependency>
 ```
+
+### 2) Change the system configurations
+
+Change the following properties in the `src/main/resources/application.properties` configuration file in case of each core system.
+
+```
+spring.datasource.url=jdbc:mysql://<address>:<port>/<database-name>  
+```
+
+#### to MariaDB
+
+```
+spring.datasource.url=jdbc:mariadb://<address>:<port>/<database-name>  
+```
+
+#### to PostgreSQL
+
+```
+spring.datasource.url=jdbc:postgresql://<address>:<port>/<database-name>  
+```
