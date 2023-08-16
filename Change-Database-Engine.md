@@ -39,16 +39,22 @@ Change the following properties in the `src/main/resources/application.propertie
 
 ```
 spring.datasource.url=jdbc:mysql://<address>:<port>/<database-name>  
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+spring.jpa.database-platform=org.hibernate.dialect.MySQL5InnoDBDialect
 ```
 
 #### to MariaDB
 
 ```
 spring.datasource.url=jdbc:mariadb://<address>:<port>/<database-name>  
+spring.datasource.driver-class-name=org.mariadb.jdbc.Driver
+spring.jpa.database-platform=org.hibernate.dialect.MariaDBDialect
 ```
 
 #### to PostgreSQL
 
 ```
 spring.datasource.url=jdbc:postgresql://<address>:<port>/<database-name>  
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
 ```
