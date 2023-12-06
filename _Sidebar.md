@@ -26,6 +26,7 @@
 
 ## HINTS
 
+* [Inter-Cloud setup](https://github.com/eclipse-arrowhead/core-java-spring/blob/master/documentation/gatekeeper/GatekeeperSetup.md)
 * [Java Memory Usage](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Java-Memory-Usage)
 * [MySQL Connections](https://github.com/eclipse-arrowhead/core-java-spring/wiki/MySQL-Connections)
 * [Change Database Engine](https://github.com/eclipse-arrowhead/core-java-spring/wiki/Change-Database-Engine)
